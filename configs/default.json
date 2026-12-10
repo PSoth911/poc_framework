@@ -1,0 +1,30 @@
+{
+    "ingestion": {
+        "supported_extensions": [".pdf"]
+    },
+    "chunking": {
+        "chunk_size": 500,
+        "chunk_overlap": 100
+    },
+    "embedding": {
+        "model_name": "BAAI/bge-m3",
+        "batch_size": 32
+    },
+    "retrieval": {
+        "top_k": 10,
+        "rrf_k": 60
+    },
+    "reranker": {
+        "model_name": "BAAI/bge-reranker-v2-m3",
+        "top_k": 5
+    },
+    "evaluation": {
+        "enabled": false,
+        "metrics": [
+            "recall",
+            "precision",
+            "mrr",
+            "ndcg"
+        ]
+    }
+}
