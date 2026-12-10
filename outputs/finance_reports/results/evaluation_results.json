@@ -1,58 +1,58 @@
 {
-    "total_questions": 12,
+    "total_questions": 30,
     "ks": [
         5,
         10
     ],
     "summary": {
         "dense": {
-            "recall@5": 0.6667,
-            "precision@5": 0.15,
-            "ndcg@5": 0.6156,
-            "recall@10": 0.75,
-            "precision@10": 0.0833,
-            "ndcg@10": 0.6407,
-            "mrr": 0.6093
+            "recall@5": 0.8167,
+            "precision@5": 0.1867,
+            "ndcg@5": 0.6891,
+            "recall@10": 0.9167,
+            "precision@10": 0.1033,
+            "ndcg@10": 0.7193,
+            "mrr": 0.659
         },
         "bm25": {
-            "recall@5": 0.8333,
-            "precision@5": 0.1833,
-            "ndcg@5": 0.7718,
-            "recall@10": 1.0,
-            "precision@10": 0.1083,
-            "ndcg@10": 0.8312,
-            "mrr": 0.7778
+            "recall@5": 0.9167,
+            "precision@5": 0.2067,
+            "ndcg@5": 0.8189,
+            "recall@10": 0.9667,
+            "precision@10": 0.11,
+            "ndcg@10": 0.838,
+            "mrr": 0.7972
         },
         "hybrid": {
-            "recall@5": 0.8333,
-            "precision@5": 0.1833,
-            "ndcg@5": 0.75,
-            "recall@10": 0.9167,
-            "precision@10": 0.1,
-            "ndcg@10": 0.7778,
-            "mrr": 0.7341
+            "recall@5": 0.9167,
+            "precision@5": 0.2067,
+            "ndcg@5": 0.823,
+            "recall@10": 0.95,
+            "precision@10": 0.1067,
+            "ndcg@10": 0.8341,
+            "mrr": 0.8131
         },
         "reranked": {
-            "recall@5": 0.9167,
-            "precision@5": 0.2,
-            "ndcg@5": 0.7609,
-            "recall@10": 0.9167,
-            "precision@10": 0.1,
-            "ndcg@10": 0.7609,
-            "mrr": 0.7083
+            "recall@5": 0.95,
+            "precision@5": 0.2133,
+            "ndcg@5": 0.8222,
+            "recall@10": 0.95,
+            "precision@10": 0.1067,
+            "ndcg@10": 0.8222,
+            "mrr": 0.7917
         }
     },
     "methods": {
         "dense": {
-            "total_questions": 12,
+            "total_questions": 30,
             "metrics": {
-                "recall@5": 0.6667,
-                "precision@5": 0.15,
-                "ndcg@5": 0.6156,
-                "recall@10": 0.75,
-                "precision@10": 0.0833,
-                "ndcg@10": 0.6407,
-                "mrr": 0.6093
+                "recall@5": 0.8167,
+                "precision@5": 0.1867,
+                "ndcg@5": 0.6891,
+                "recall@10": 0.9167,
+                "precision@10": 0.1033,
+                "ndcg@10": 0.7193,
+                "mrr": 0.659
             },
             "individual_results": [
                 {
@@ -108,6 +108,58 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "What were Apple's cash and cash equivalents, current marketable securities, accounts receivable, and total current assets as of September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "c3d71c04352e609f",
+                        "983de93fb30e4dfb",
+                        "6a2aa76fdfcf678c",
+                        "139697ee914a7f52",
+                        "ef115d2ee45facec",
+                        "536f68900d8fe888",
+                        "6a7e794261fd3d37",
+                        "d83b51aaf54ae483",
+                        "f50feeaf0fb91dc8",
+                        "785323e24d940a2a"
+                    ],
+                    "relevant_chunk_ids": [
+                        "c3d71c04352e609f"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was Apple's Non-GAAP adjustment to provision for income taxes for the three and twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "139697ee914a7f52",
+                        "6a2aa76fdfcf678c",
+                        "983de93fb30e4dfb",
+                        "d0c967c941710751",
+                        "39dd67e81f4d2a3a",
+                        "687b0420aac7e57d",
+                        "c3d71c04352e609f",
+                        "e415d619ddd49294",
+                        "284b8f053d1c3163",
+                        "10d45367366749b4"
+                    ],
+                    "relevant_chunk_ids": [
+                        "139697ee914a7f52"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
                     "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
                     "retrieved_chunk_ids": [
                         "28ed17a7c152c708",
@@ -122,16 +174,17 @@
                         "1e248c88ddb0bae6"
                     ],
                     "relevant_chunk_ids": [
-                        "d83b51aaf54ae483"
+                        "d83b51aaf54ae483",
+                        "66fe1516454cb423"
                     ],
-                    "first_relevant_rank": null,
-                    "mrr": 0.0,
-                    "recall@5": 0.0,
-                    "precision@5": 0.0,
-                    "ndcg@5": 0.0,
-                    "recall@10": 0.0,
-                    "precision@10": 0.0,
-                    "ndcg@10": 0.0
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 0.5,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.38685280723454163,
+                    "recall@10": 0.5,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.38685280723454163
                 },
                 {
                     "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
@@ -158,6 +211,136 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 1.0
+                },
+                {
+                    "query": "What does MSCI identify as its two biggest competitive advantages, and how did its outstanding shares change from F2020 to F2024?",
+                    "retrieved_chunk_ids": [
+                        "1e248c88ddb0bae6",
+                        "11bf0fcf0376e454",
+                        "8ab8d67a93719795",
+                        "83b72720d0f0afbc",
+                        "1e4a8df00dc5de41",
+                        "9d48fa71afec6474",
+                        "76efbff95643daef",
+                        "28ed17a7c152c708",
+                        "9b5ac07a897270c6",
+                        "6a542066fde8385b"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1e248c88ddb0bae6"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How do asset managers and investors use the MSCI ESG Manager platform and MSCI Climate Solutions?",
+                    "retrieved_chunk_ids": [
+                        "b372ae6c48dc0312",
+                        "8166a0e77f5076e9",
+                        "c9a814c2298dc92b",
+                        "11bf0fcf0376e454",
+                        "80fb20e7a53c8f39",
+                        "dc5d1a2d1b79527a",
+                        "de9dde2ee95d23c3",
+                        "975c470bed5e10bd",
+                        "ec8ae92c6b31396b",
+                        "658411a49d0bdcf8"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b372ae6c48dc0312"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What business and intellectual property risks related to artificial intelligence does MSCI highlight in its 2024 Annual Report?",
+                    "retrieved_chunk_ids": [
+                        "9d48fa71afec6474",
+                        "11bf0fcf0376e454",
+                        "85183c88e24c1bee",
+                        "467c7dbc0498fc0e",
+                        "159e1433130ef04a",
+                        "76efbff95643daef",
+                        "1e4a8df00dc5de41",
+                        "23a50ef262ae304a",
+                        "5d3ef6a1cbcd028f",
+                        "4cf101561a834756"
+                    ],
+                    "relevant_chunk_ids": [
+                        "4cf101561a834756"
+                    ],
+                    "first_relevant_rank": 10,
+                    "mrr": 0.1,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.2890648263178879
+                },
+                {
+                    "query": "What does MSCI mean by Run Rate and why is Subscription Sales an important operating metric?",
+                    "retrieved_chunk_ids": [
+                        "292b516dc3f546cf",
+                        "99605e7d010787d1",
+                        "52f35a9878d2247a",
+                        "8b7b4855450ae35a",
+                        "bdd1a0faf35a94e6",
+                        "c18c30a7a48ffd70",
+                        "15a179ba3352ed73",
+                        "ec8ae92c6b31396b",
+                        "1e4a8df00dc5de41",
+                        "b672be99b64dc285"
+                    ],
+                    "relevant_chunk_ids": [
+                        "99605e7d010787d1"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "How much authorization remained available under MSCI's stock repurchase program as of February 6, 2025?",
+                    "retrieved_chunk_ids": [
+                        "15a179ba3352ed73",
+                        "306918c3957c0b39",
+                        "e860747ed9df094c",
+                        "6e2d3890e266f185",
+                        "29359c3bf7376087",
+                        "21d4a7f51707733a",
+                        "8cc09225d9471388",
+                        "b2e6fbbef8bc6d55",
+                        "6a7e794261fd3d37",
+                        "da8b7a51a1438913"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b2e6fbbef8bc6d55"
+                    ],
+                    "first_relevant_rank": 8,
+                    "mrr": 0.125,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.31546487678572877
                 },
                 {
                     "query": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
@@ -212,6 +395,84 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "What were BeiGene's long-term debt, total non-current liabilities, and total liabilities as of December 31, 2024 compared to 2023?",
+                    "retrieved_chunk_ids": [
+                        "f82782c3fdea321c",
+                        "c0947fd93dce9b9e",
+                        "e1efd7785e6d7987",
+                        "a048d2615059c6a3",
+                        "e358af0606d197c7",
+                        "de0f6a4b84536c25",
+                        "d83b51aaf54ae483",
+                        "536f68900d8fe888",
+                        "f65454c28e08df3e",
+                        "284b8f053d1c3163"
+                    ],
+                    "relevant_chunk_ids": [
+                        "e358af0606d197c7"
+                    ],
+                    "first_relevant_rank": 5,
+                    "mrr": 0.2,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.38685280723454163,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.38685280723454163
+                },
+                {
+                    "query": "What were the beginning balance, current-year additions, and ending balance of BeiGene's gross unrecognized tax benefits for 2024?",
+                    "retrieved_chunk_ids": [
+                        "284b8f053d1c3163",
+                        "e1efd7785e6d7987",
+                        "f82782c3fdea321c",
+                        "de0f6a4b84536c25",
+                        "b5f485d09dcf6cbd",
+                        "28577f80cf093e2e",
+                        "3ad0bd41e3b9f689",
+                        "c0947fd93dce9b9e",
+                        "2764ce84f5250920",
+                        "e415d619ddd49294"
+                    ],
+                    "relevant_chunk_ids": [
+                        "284b8f053d1c3163"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How large is BeiGene's global clinical team and what operational advantage does it provide for clinical trials?",
+                    "retrieved_chunk_ids": [
+                        "de0f6a4b84536c25",
+                        "12420a5e97f3a266",
+                        "96439f95d7dbff33",
+                        "bcaf081c49c074bd",
+                        "715ef9db3eeeaa68",
+                        "e1efd7785e6d7987",
+                        "c59bfd282625e145",
+                        "0879aa65e6018926",
+                        "f82782c3fdea321c",
+                        "1c8742c12ad412f5"
+                    ],
+                    "relevant_chunk_ids": [
+                        "12420a5e97f3a266"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
                     "query": "How many In-Plant programs and installed vending units did MSC Industrial Supply have at the end of FY24?",
                     "retrieved_chunk_ids": [
                         "1f8f64922a5498dd",
@@ -262,6 +523,58 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 1.0
+                },
+                {
+                    "query": "How large is the North American MRO market directly addressable by MSC and approximately how many distributors exist in the US?",
+                    "retrieved_chunk_ids": [
+                        "a90eacf921fdba04",
+                        "36b19a41e1707fcc",
+                        "038a183763fdab0a",
+                        "232ac9c5c7302418",
+                        "3275d0c81d33532a",
+                        "6a542066fde8385b",
+                        "97498cc50aafffe3",
+                        "7e22c7bcd71b1b72",
+                        "f8bae049d72c4299",
+                        "f0aa56047a173790"
+                    ],
+                    "relevant_chunk_ids": [
+                        "a90eacf921fdba04"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Why does MSC management consider Free Cash Flow (FCF) useful, and what limitations of FCF do they note?",
+                    "retrieved_chunk_ids": [
+                        "8e57a9691577d941",
+                        "bb164934b5af18bb",
+                        "27b6e2f44e251dfb",
+                        "6559cbe4050b5138",
+                        "f0aa56047a173790",
+                        "038a183763fdab0a",
+                        "97498cc50aafffe3",
+                        "1e4a8df00dc5de41",
+                        "3275d0c81d33532a",
+                        "4b940e09cc7721c9"
+                    ],
+                    "relevant_chunk_ids": [
+                        "27b6e2f44e251dfb"
+                    ],
+                    "first_relevant_rank": 3,
+                    "mrr": 0.3333333333333333,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.5,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.5
                 },
                 {
                     "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
@@ -316,6 +629,110 @@
                     "ndcg@10": 0.0
                 },
                 {
+                    "query": "How are internal controls evaluated and reviewed for the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "6895f662a55f10c1",
+                        "f6d8bcd91ebda44f",
+                        "35ff9bc03c92ae27",
+                        "0fc751b5ea879481",
+                        "da83bc4c8e09d047",
+                        "b43f487b8482a6fd",
+                        "99502c1e72f67135",
+                        "46d5f7fbd0b9e28d",
+                        "97497751e173557f",
+                        "0a13ae283833243e"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6895f662a55f10c1"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "In Note 4 of the El Paso ACFR, what were the August 31, 2023 fair values and hierarchy level of the Large Cap Index and Large Cap Dynamic bank collective investment funds?",
+                    "retrieved_chunk_ids": [
+                        "f02ea215710baabc",
+                        "9d6ad44a6eb699a6",
+                        "b66693e61c3e95de",
+                        "a5a4757cf25ab913",
+                        "cb0807645e8f8f1b",
+                        "84e7026d40b01fe2",
+                        "49771d2dd3308117",
+                        "0308715a47a7255f",
+                        "d284a92bf9d627b1",
+                        "4031464dfd418ac7"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9d6ad44a6eb699a6"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "What is the maximum share of a private equity pooled or fund-of-funds vehicle that CEPERT investments should represent under its investment guidelines?",
+                    "retrieved_chunk_ids": [
+                        "9eba0e6eb2041b06",
+                        "5fcec0f6adf04f89",
+                        "ac65944166f3f422",
+                        "0308715a47a7255f",
+                        "3b990832fce1f3cf",
+                        "b84a393ee8b21bec",
+                        "b9805f2d5f23943b",
+                        "2fe4a58628f22d13",
+                        "ec6b124db05a955c",
+                        "49771d2dd3308117"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9eba0e6eb2041b06"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How can a retiring member convert unused sick leave into service under Schedule B of the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "861e1269f0e6bd2e",
+                        "b43f487b8482a6fd",
+                        "04dc716db630e095",
+                        "bc3d850eb8fd1c3c",
+                        "66cffbe12d6a00f2",
+                        "0fc751b5ea879481",
+                        "e57f29c2ba92f7b5",
+                        "97497751e173557f",
+                        "54a50920981ccdb8",
+                        "46d5f7fbd0b9e28d"
+                    ],
+                    "relevant_chunk_ids": [
+                        "66cffbe12d6a00f2"
+                    ],
+                    "first_relevant_rank": 5,
+                    "mrr": 0.2,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.38685280723454163,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.38685280723454163
+                },
+                {
                     "query": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
                     "retrieved_chunk_ids": [
                         "ecde842f60491be7",
@@ -367,19 +784,73 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 0.3010299956639812
+                },
+                {
+                    "query": "How are loans acquired directly by a public entity treated and how are inventories defined in the Rwanda PFM Reform Project audited financial statements?",
+                    "retrieved_chunk_ids": [
+                        "608f7d5d46240767",
+                        "a2fcb387cefececb",
+                        "8d5bd11d1c7eeb02",
+                        "6536c6a2d3926c87",
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632",
+                        "883f08bd40847180",
+                        "42f51ea22df36f64",
+                        "07f772683ef056fb",
+                        "ef12c6ea221d42c1"
+                    ],
+                    "relevant_chunk_ids": [
+                        "608f7d5d46240767"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Under which constitutional article and law does the Office of the Auditor General of Rwanda conduct the audit of the Public Finance Management Reform Project?",
+                    "retrieved_chunk_ids": [
+                        "929cf2b1ac47eb40",
+                        "883f08bd40847180",
+                        "6cde748986f74f24",
+                        "878b1213ab6f57a3",
+                        "6536c6a2d3926c87",
+                        "209769a766c71db1",
+                        "83bc1cde3845eaa5",
+                        "57918c4272380a4d",
+                        "07f772683ef056fb",
+                        "901983a2f2168d75"
+                    ],
+                    "relevant_chunk_ids": [
+                        "878b1213ab6f57a3",
+                        "883f08bd40847180",
+                        "6cde748986f74f24"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.6,
+                    "ndcg@5": 0.7328286204777911,
+                    "recall@10": 1.0,
+                    "precision@10": 0.3,
+                    "ndcg@10": 0.7328286204777911
                 }
             ]
         },
         "bm25": {
-            "total_questions": 12,
+            "total_questions": 30,
             "metrics": {
-                "recall@5": 0.8333,
-                "precision@5": 0.1833,
-                "ndcg@5": 0.7718,
-                "recall@10": 1.0,
-                "precision@10": 0.1083,
-                "ndcg@10": 0.8312,
-                "mrr": 0.7778
+                "recall@5": 0.9167,
+                "precision@5": 0.2067,
+                "ndcg@5": 0.8189,
+                "recall@10": 0.9667,
+                "precision@10": 0.11,
+                "ndcg@10": 0.838,
+                "mrr": 0.7972
             },
             "individual_results": [
                 {
@@ -435,6 +906,58 @@
                     "ndcg@10": 0.3562071871080222
                 },
                 {
+                    "query": "What were Apple's cash and cash equivalents, current marketable securities, accounts receivable, and total current assets as of September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "983de93fb30e4dfb",
+                        "c3d71c04352e609f",
+                        "ef115d2ee45facec",
+                        "536f68900d8fe888",
+                        "6a7e794261fd3d37",
+                        "e7756a5e39a55fcb",
+                        "b2e6fbbef8bc6d55",
+                        "f50feeaf0fb91dc8",
+                        "f82782c3fdea321c",
+                        "09666c0006e7328c"
+                    ],
+                    "relevant_chunk_ids": [
+                        "c3d71c04352e609f"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "What was Apple's Non-GAAP adjustment to provision for income taxes for the three and twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "139697ee914a7f52",
+                        "6a2aa76fdfcf678c",
+                        "b2e6fbbef8bc6d55",
+                        "fc27d42df7b7fd21",
+                        "983de93fb30e4dfb",
+                        "e860747ed9df094c",
+                        "4066dd5678271952",
+                        "4e59592f819001a7",
+                        "4dfe22126eee4f83",
+                        "184e3ba582f7b031"
+                    ],
+                    "relevant_chunk_ids": [
+                        "139697ee914a7f52"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
                     "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
                     "retrieved_chunk_ids": [
                         "87b8035956b680fd",
@@ -449,16 +972,17 @@
                         "28ed17a7c152c708"
                     ],
                     "relevant_chunk_ids": [
-                        "d83b51aaf54ae483"
+                        "d83b51aaf54ae483",
+                        "66fe1516454cb423"
                     ],
-                    "first_relevant_rank": 6,
-                    "mrr": 0.16666666666666666,
-                    "recall@5": 0.0,
-                    "precision@5": 0.0,
-                    "ndcg@5": 0.0,
+                    "first_relevant_rank": 4,
+                    "mrr": 0.25,
+                    "recall@5": 0.5,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.2640681225725909,
                     "recall@10": 1.0,
-                    "precision@10": 0.1,
-                    "ndcg@10": 0.3562071871080222
+                    "precision@10": 0.2,
+                    "ndcg@10": 0.48247555939075504
                 },
                 {
                     "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
@@ -476,6 +1000,136 @@
                     ],
                     "relevant_chunk_ids": [
                         "21fbff1ab0d063e5"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What does MSCI identify as its two biggest competitive advantages, and how did its outstanding shares change from F2020 to F2024?",
+                    "retrieved_chunk_ids": [
+                        "1e248c88ddb0bae6",
+                        "11bf0fcf0376e454",
+                        "8ab8d67a93719795",
+                        "9d48fa71afec6474",
+                        "9b5ac07a897270c6",
+                        "76efbff95643daef",
+                        "83b72720d0f0afbc",
+                        "0b9b2e398c6bcb38",
+                        "7e22c7bcd71b1b72",
+                        "0a4874acd44fd081"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1e248c88ddb0bae6"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How do asset managers and investors use the MSCI ESG Manager platform and MSCI Climate Solutions?",
+                    "retrieved_chunk_ids": [
+                        "80fb20e7a53c8f39",
+                        "b372ae6c48dc0312",
+                        "8166a0e77f5076e9",
+                        "dc5d1a2d1b79527a",
+                        "c9a814c2298dc92b",
+                        "11bf0fcf0376e454",
+                        "de9dde2ee95d23c3",
+                        "76efbff95643daef",
+                        "975c470bed5e10bd",
+                        "e811798e00510dea"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b372ae6c48dc0312"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "What business and intellectual property risks related to artificial intelligence does MSCI highlight in its 2024 Annual Report?",
+                    "retrieved_chunk_ids": [
+                        "9d48fa71afec6474",
+                        "11bf0fcf0376e454",
+                        "23a50ef262ae304a",
+                        "07378fdb7cfe0545",
+                        "623d48c2bd242dfd",
+                        "90912bd1dfd64044",
+                        "accb43e8e6adc282",
+                        "5f35ee45fc20e2e3",
+                        "69b13d0a48b28fd6",
+                        "467c7dbc0498fc0e"
+                    ],
+                    "relevant_chunk_ids": [
+                        "4cf101561a834756"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "What does MSCI mean by Run Rate and why is Subscription Sales an important operating metric?",
+                    "retrieved_chunk_ids": [
+                        "99605e7d010787d1",
+                        "4066dd5678271952",
+                        "fc27d42df7b7fd21",
+                        "292b516dc3f546cf",
+                        "52f35a9878d2247a",
+                        "bdd1a0faf35a94e6",
+                        "2d8b880a5908e33d",
+                        "8b38aa83cb29619b",
+                        "0c2f920ae6245690",
+                        "b21635ccb9cae3c3"
+                    ],
+                    "relevant_chunk_ids": [
+                        "99605e7d010787d1"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How much authorization remained available under MSCI's stock repurchase program as of February 6, 2025?",
+                    "retrieved_chunk_ids": [
+                        "b2e6fbbef8bc6d55",
+                        "306918c3957c0b39",
+                        "e860747ed9df094c",
+                        "15a179ba3352ed73",
+                        "e8ea15c81e091abc",
+                        "29359c3bf7376087",
+                        "64e856318125242a",
+                        "0a4874acd44fd081",
+                        "27b6e2f44e251dfb",
+                        "15aa4014bf6fee64"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b2e6fbbef8bc6d55"
                     ],
                     "first_relevant_rank": 1,
                     "mrr": 1.0,
@@ -539,6 +1193,84 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "What were BeiGene's long-term debt, total non-current liabilities, and total liabilities as of December 31, 2024 compared to 2023?",
+                    "retrieved_chunk_ids": [
+                        "e358af0606d197c7",
+                        "6a7e794261fd3d37",
+                        "df82b3c32d4deec3",
+                        "536f68900d8fe888",
+                        "1ccaa17248233db7",
+                        "f65454c28e08df3e",
+                        "c3d71c04352e609f",
+                        "219b99e253ed5fe9",
+                        "9b03baad7741f049",
+                        "4b46a09298ccc302"
+                    ],
+                    "relevant_chunk_ids": [
+                        "e358af0606d197c7"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were the beginning balance, current-year additions, and ending balance of BeiGene's gross unrecognized tax benefits for 2024?",
+                    "retrieved_chunk_ids": [
+                        "284b8f053d1c3163",
+                        "28577f80cf093e2e",
+                        "63c2c464d79b9862",
+                        "219b99e253ed5fe9",
+                        "4479116b4783d214",
+                        "ea290303d3503e1a",
+                        "e00e68b3f2d9179a",
+                        "3ad0bd41e3b9f689",
+                        "7017e56d053732e1",
+                        "1c3c487fd8f0200e"
+                    ],
+                    "relevant_chunk_ids": [
+                        "284b8f053d1c3163"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How large is BeiGene's global clinical team and what operational advantage does it provide for clinical trials?",
+                    "retrieved_chunk_ids": [
+                        "12420a5e97f3a266",
+                        "bcaf081c49c074bd",
+                        "f8b7e7640b10438c",
+                        "3d9b5e060e804cc9",
+                        "07378fdb7cfe0545",
+                        "97a52c8988a2f1d1",
+                        "dd5a48569dcb3395",
+                        "a2bace1e40bdc30d",
+                        "0d77d6656b76b5bc",
+                        "9f2448d6a0d30102"
+                    ],
+                    "relevant_chunk_ids": [
+                        "12420a5e97f3a266"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
                     "query": "How many In-Plant programs and installed vending units did MSC Industrial Supply have at the end of FY24?",
                     "retrieved_chunk_ids": [
                         "6559cbe4050b5138",
@@ -591,6 +1323,58 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "How large is the North American MRO market directly addressable by MSC and approximately how many distributors exist in the US?",
+                    "retrieved_chunk_ids": [
+                        "a90eacf921fdba04",
+                        "36b19a41e1707fcc",
+                        "232ac9c5c7302418",
+                        "038a183763fdab0a",
+                        "1e4a8df00dc5de41",
+                        "6559cbe4050b5138",
+                        "4b46a09298ccc302",
+                        "09666c0006e7328c",
+                        "9f2448d6a0d30102",
+                        "8deed37be8afb5c7"
+                    ],
+                    "relevant_chunk_ids": [
+                        "a90eacf921fdba04"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Why does MSC management consider Free Cash Flow (FCF) useful, and what limitations of FCF do they note?",
+                    "retrieved_chunk_ids": [
+                        "8e57a9691577d941",
+                        "27b6e2f44e251dfb",
+                        "bb164934b5af18bb",
+                        "6559cbe4050b5138",
+                        "d3977cd7ed64a2f1",
+                        "92ffd1dd4168a52c",
+                        "a90df1470ed73fa2",
+                        "4b940e09cc7721c9",
+                        "86fa59196f873306",
+                        "4066dd5678271952"
+                    ],
+                    "relevant_chunk_ids": [
+                        "27b6e2f44e251dfb"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
                     "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
                     "retrieved_chunk_ids": [
                         "4031464dfd418ac7",
@@ -632,6 +1416,110 @@
                     ],
                     "relevant_chunk_ids": [
                         "7f9e37b6c9e5f664"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "How are internal controls evaluated and reviewed for the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "6895f662a55f10c1",
+                        "f6d8bcd91ebda44f",
+                        "0fc751b5ea879481",
+                        "46d5f7fbd0b9e28d",
+                        "b19aedf394ee8a9a",
+                        "2925aca64174cbd4",
+                        "b43f487b8482a6fd",
+                        "61c755c4f900bb1a",
+                        "0c4a0d68c27b5ccb",
+                        "839339a988698eee"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6895f662a55f10c1"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "In Note 4 of the El Paso ACFR, what were the August 31, 2023 fair values and hierarchy level of the Large Cap Index and Large Cap Dynamic bank collective investment funds?",
+                    "retrieved_chunk_ids": [
+                        "f02ea215710baabc",
+                        "9d6ad44a6eb699a6",
+                        "09666c0006e7328c",
+                        "c3b4de12766fcdc4",
+                        "d284a92bf9d627b1",
+                        "b66693e61c3e95de",
+                        "cb0807645e8f8f1b",
+                        "4031464dfd418ac7",
+                        "cad7c8e24904032a",
+                        "a3554253d67d2baf"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9d6ad44a6eb699a6"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "What is the maximum share of a private equity pooled or fund-of-funds vehicle that CEPERT investments should represent under its investment guidelines?",
+                    "retrieved_chunk_ids": [
+                        "9eba0e6eb2041b06",
+                        "49771d2dd3308117",
+                        "5fcec0f6adf04f89",
+                        "ac65944166f3f422",
+                        "0308715a47a7255f",
+                        "b9805f2d5f23943b",
+                        "ec6b124db05a955c",
+                        "3b990832fce1f3cf",
+                        "29ba3a1ab067828f",
+                        "1544fab422e11e8f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9eba0e6eb2041b06"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How can a retiring member convert unused sick leave into service under Schedule B of the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "861e1269f0e6bd2e",
+                        "66cffbe12d6a00f2",
+                        "0fc751b5ea879481",
+                        "54a50920981ccdb8",
+                        "04dc716db630e095",
+                        "bc3d850eb8fd1c3c",
+                        "0c4a0d68c27b5ccb",
+                        "f734ad531c9b5c0c",
+                        "e57f29c2ba92f7b5",
+                        "84e7026d40b01fe2"
+                    ],
+                    "relevant_chunk_ids": [
+                        "66cffbe12d6a00f2"
                     ],
                     "first_relevant_rank": 2,
                     "mrr": 0.5,
@@ -694,19 +1582,73 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 1.0
+                },
+                {
+                    "query": "How are loans acquired directly by a public entity treated and how are inventories defined in the Rwanda PFM Reform Project audited financial statements?",
+                    "retrieved_chunk_ids": [
+                        "608f7d5d46240767",
+                        "8d5bd11d1c7eeb02",
+                        "6c2e3a56f8ed54bd",
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632",
+                        "a2fcb387cefececb",
+                        "6cde748986f74f24",
+                        "bfe9c063566d7671",
+                        "878b1213ab6f57a3",
+                        "70ced05099bf3687"
+                    ],
+                    "relevant_chunk_ids": [
+                        "608f7d5d46240767"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Under which constitutional article and law does the Office of the Auditor General of Rwanda conduct the audit of the Public Finance Management Reform Project?",
+                    "retrieved_chunk_ids": [
+                        "6cde748986f74f24",
+                        "6536c6a2d3926c87",
+                        "883f08bd40847180",
+                        "929cf2b1ac47eb40",
+                        "878b1213ab6f57a3",
+                        "83bc1cde3845eaa5",
+                        "300c0a74ed5e32c9",
+                        "57918c4272380a4d",
+                        "ef12c6ea221d42c1",
+                        "209769a766c71db1"
+                    ],
+                    "relevant_chunk_ids": [
+                        "878b1213ab6f57a3",
+                        "883f08bd40847180",
+                        "6cde748986f74f24"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.6,
+                    "ndcg@5": 0.8854598815714874,
+                    "recall@10": 1.0,
+                    "precision@10": 0.3,
+                    "ndcg@10": 0.8854598815714874
                 }
             ]
         },
         "hybrid": {
-            "total_questions": 12,
+            "total_questions": 30,
             "metrics": {
-                "recall@5": 0.8333,
-                "precision@5": 0.1833,
-                "ndcg@5": 0.75,
-                "recall@10": 0.9167,
-                "precision@10": 0.1,
-                "ndcg@10": 0.7778,
-                "mrr": 0.7341
+                "recall@5": 0.9167,
+                "precision@5": 0.2067,
+                "ndcg@5": 0.823,
+                "recall@10": 0.95,
+                "precision@10": 0.1067,
+                "ndcg@10": 0.8341,
+                "mrr": 0.8131
             },
             "individual_results": [
                 {
@@ -762,6 +1704,58 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "What were Apple's cash and cash equivalents, current marketable securities, accounts receivable, and total current assets as of September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "c3d71c04352e609f",
+                        "983de93fb30e4dfb",
+                        "ef115d2ee45facec",
+                        "536f68900d8fe888",
+                        "6a7e794261fd3d37",
+                        "f50feeaf0fb91dc8",
+                        "6a2aa76fdfcf678c",
+                        "139697ee914a7f52",
+                        "e7756a5e39a55fcb",
+                        "b2e6fbbef8bc6d55"
+                    ],
+                    "relevant_chunk_ids": [
+                        "c3d71c04352e609f"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was Apple's Non-GAAP adjustment to provision for income taxes for the three and twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "139697ee914a7f52",
+                        "6a2aa76fdfcf678c",
+                        "983de93fb30e4dfb",
+                        "b2e6fbbef8bc6d55",
+                        "d0c967c941710751",
+                        "fc27d42df7b7fd21",
+                        "39dd67e81f4d2a3a",
+                        "687b0420aac7e57d",
+                        "e860747ed9df094c",
+                        "c3d71c04352e609f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "139697ee914a7f52"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
                     "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
                     "retrieved_chunk_ids": [
                         "66fe1516454cb423",
@@ -776,16 +1770,17 @@
                         "11fab44ddea67484"
                     ],
                     "relevant_chunk_ids": [
-                        "d83b51aaf54ae483"
+                        "d83b51aaf54ae483",
+                        "66fe1516454cb423"
                     ],
-                    "first_relevant_rank": null,
-                    "mrr": 0.0,
-                    "recall@5": 0.0,
-                    "precision@5": 0.0,
-                    "ndcg@5": 0.0,
-                    "recall@10": 0.0,
-                    "precision@10": 0.0,
-                    "ndcg@10": 0.0
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 0.5,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6131471927654584,
+                    "recall@10": 0.5,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6131471927654584
                 },
                 {
                     "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
@@ -812,6 +1807,136 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 1.0
+                },
+                {
+                    "query": "What does MSCI identify as its two biggest competitive advantages, and how did its outstanding shares change from F2020 to F2024?",
+                    "retrieved_chunk_ids": [
+                        "1e248c88ddb0bae6",
+                        "11bf0fcf0376e454",
+                        "8ab8d67a93719795",
+                        "9d48fa71afec6474",
+                        "83b72720d0f0afbc",
+                        "76efbff95643daef",
+                        "9b5ac07a897270c6",
+                        "1e4a8df00dc5de41",
+                        "28ed17a7c152c708",
+                        "0b9b2e398c6bcb38"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1e248c88ddb0bae6"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How do asset managers and investors use the MSCI ESG Manager platform and MSCI Climate Solutions?",
+                    "retrieved_chunk_ids": [
+                        "b372ae6c48dc0312",
+                        "8166a0e77f5076e9",
+                        "80fb20e7a53c8f39",
+                        "c9a814c2298dc92b",
+                        "11bf0fcf0376e454",
+                        "dc5d1a2d1b79527a",
+                        "de9dde2ee95d23c3",
+                        "975c470bed5e10bd",
+                        "76efbff95643daef",
+                        "ec8ae92c6b31396b"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b372ae6c48dc0312"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What business and intellectual property risks related to artificial intelligence does MSCI highlight in its 2024 Annual Report?",
+                    "retrieved_chunk_ids": [
+                        "9d48fa71afec6474",
+                        "11bf0fcf0376e454",
+                        "23a50ef262ae304a",
+                        "467c7dbc0498fc0e",
+                        "85183c88e24c1bee",
+                        "07378fdb7cfe0545",
+                        "159e1433130ef04a",
+                        "623d48c2bd242dfd",
+                        "76efbff95643daef",
+                        "90912bd1dfd64044"
+                    ],
+                    "relevant_chunk_ids": [
+                        "4cf101561a834756"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "What does MSCI mean by Run Rate and why is Subscription Sales an important operating metric?",
+                    "retrieved_chunk_ids": [
+                        "99605e7d010787d1",
+                        "292b516dc3f546cf",
+                        "52f35a9878d2247a",
+                        "bdd1a0faf35a94e6",
+                        "4066dd5678271952",
+                        "fc27d42df7b7fd21",
+                        "8b7b4855450ae35a",
+                        "c18c30a7a48ffd70",
+                        "15a179ba3352ed73",
+                        "2d8b880a5908e33d"
+                    ],
+                    "relevant_chunk_ids": [
+                        "99605e7d010787d1"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How much authorization remained available under MSCI's stock repurchase program as of February 6, 2025?",
+                    "retrieved_chunk_ids": [
+                        "306918c3957c0b39",
+                        "15a179ba3352ed73",
+                        "e860747ed9df094c",
+                        "b2e6fbbef8bc6d55",
+                        "29359c3bf7376087",
+                        "6e2d3890e266f185",
+                        "e8ea15c81e091abc",
+                        "21d4a7f51707733a",
+                        "8cc09225d9471388",
+                        "64e856318125242a"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b2e6fbbef8bc6d55"
+                    ],
+                    "first_relevant_rank": 4,
+                    "mrr": 0.25,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.43067655807339306,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.43067655807339306
                 },
                 {
                     "query": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
@@ -855,6 +1980,84 @@
                     ],
                     "relevant_chunk_ids": [
                         "ef115d2ee45facec"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were BeiGene's long-term debt, total non-current liabilities, and total liabilities as of December 31, 2024 compared to 2023?",
+                    "retrieved_chunk_ids": [
+                        "e358af0606d197c7",
+                        "536f68900d8fe888",
+                        "f65454c28e08df3e",
+                        "f82782c3fdea321c",
+                        "c0947fd93dce9b9e",
+                        "6a7e794261fd3d37",
+                        "e1efd7785e6d7987",
+                        "df82b3c32d4deec3",
+                        "a048d2615059c6a3",
+                        "1ccaa17248233db7"
+                    ],
+                    "relevant_chunk_ids": [
+                        "e358af0606d197c7"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were the beginning balance, current-year additions, and ending balance of BeiGene's gross unrecognized tax benefits for 2024?",
+                    "retrieved_chunk_ids": [
+                        "284b8f053d1c3163",
+                        "28577f80cf093e2e",
+                        "3ad0bd41e3b9f689",
+                        "e1efd7785e6d7987",
+                        "f82782c3fdea321c",
+                        "63c2c464d79b9862",
+                        "de0f6a4b84536c25",
+                        "219b99e253ed5fe9",
+                        "b5f485d09dcf6cbd",
+                        "4479116b4783d214"
+                    ],
+                    "relevant_chunk_ids": [
+                        "284b8f053d1c3163"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How large is BeiGene's global clinical team and what operational advantage does it provide for clinical trials?",
+                    "retrieved_chunk_ids": [
+                        "12420a5e97f3a266",
+                        "bcaf081c49c074bd",
+                        "de0f6a4b84536c25",
+                        "96439f95d7dbff33",
+                        "f8b7e7640b10438c",
+                        "3d9b5e060e804cc9",
+                        "715ef9db3eeeaa68",
+                        "07378fdb7cfe0545",
+                        "e1efd7785e6d7987",
+                        "97a52c8988a2f1d1"
+                    ],
+                    "relevant_chunk_ids": [
+                        "12420a5e97f3a266"
                     ],
                     "first_relevant_rank": 1,
                     "mrr": 1.0,
@@ -918,6 +2121,58 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "How large is the North American MRO market directly addressable by MSC and approximately how many distributors exist in the US?",
+                    "retrieved_chunk_ids": [
+                        "a90eacf921fdba04",
+                        "36b19a41e1707fcc",
+                        "038a183763fdab0a",
+                        "232ac9c5c7302418",
+                        "3275d0c81d33532a",
+                        "1e4a8df00dc5de41",
+                        "6a542066fde8385b",
+                        "6559cbe4050b5138",
+                        "97498cc50aafffe3",
+                        "4b46a09298ccc302"
+                    ],
+                    "relevant_chunk_ids": [
+                        "a90eacf921fdba04"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Why does MSC management consider Free Cash Flow (FCF) useful, and what limitations of FCF do they note?",
+                    "retrieved_chunk_ids": [
+                        "8e57a9691577d941",
+                        "bb164934b5af18bb",
+                        "27b6e2f44e251dfb",
+                        "6559cbe4050b5138",
+                        "4b940e09cc7721c9",
+                        "f0aa56047a173790",
+                        "d3977cd7ed64a2f1",
+                        "038a183763fdab0a",
+                        "92ffd1dd4168a52c",
+                        "97498cc50aafffe3"
+                    ],
+                    "relevant_chunk_ids": [
+                        "27b6e2f44e251dfb"
+                    ],
+                    "first_relevant_rank": 3,
+                    "mrr": 0.3333333333333333,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.5,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.5
+                },
+                {
                     "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
                     "retrieved_chunk_ids": [
                         "09666c0006e7328c",
@@ -968,6 +2223,110 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 0.3333333333333333
+                },
+                {
+                    "query": "How are internal controls evaluated and reviewed for the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "6895f662a55f10c1",
+                        "f6d8bcd91ebda44f",
+                        "0fc751b5ea879481",
+                        "46d5f7fbd0b9e28d",
+                        "b43f487b8482a6fd",
+                        "35ff9bc03c92ae27",
+                        "da83bc4c8e09d047",
+                        "b19aedf394ee8a9a",
+                        "2925aca64174cbd4",
+                        "99502c1e72f67135"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6895f662a55f10c1"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "In Note 4 of the El Paso ACFR, what were the August 31, 2023 fair values and hierarchy level of the Large Cap Index and Large Cap Dynamic bank collective investment funds?",
+                    "retrieved_chunk_ids": [
+                        "f02ea215710baabc",
+                        "9d6ad44a6eb699a6",
+                        "b66693e61c3e95de",
+                        "cb0807645e8f8f1b",
+                        "d284a92bf9d627b1",
+                        "4031464dfd418ac7",
+                        "09666c0006e7328c",
+                        "a5a4757cf25ab913",
+                        "c3b4de12766fcdc4",
+                        "84e7026d40b01fe2"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9d6ad44a6eb699a6"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "What is the maximum share of a private equity pooled or fund-of-funds vehicle that CEPERT investments should represent under its investment guidelines?",
+                    "retrieved_chunk_ids": [
+                        "9eba0e6eb2041b06",
+                        "5fcec0f6adf04f89",
+                        "ac65944166f3f422",
+                        "0308715a47a7255f",
+                        "49771d2dd3308117",
+                        "3b990832fce1f3cf",
+                        "b9805f2d5f23943b",
+                        "ec6b124db05a955c",
+                        "b84a393ee8b21bec",
+                        "2fe4a58628f22d13"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9eba0e6eb2041b06"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How can a retiring member convert unused sick leave into service under Schedule B of the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "861e1269f0e6bd2e",
+                        "66cffbe12d6a00f2",
+                        "04dc716db630e095",
+                        "0fc751b5ea879481",
+                        "bc3d850eb8fd1c3c",
+                        "54a50920981ccdb8",
+                        "e57f29c2ba92f7b5",
+                        "b43f487b8482a6fd",
+                        "0c4a0d68c27b5ccb",
+                        "97497751e173557f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "66cffbe12d6a00f2"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
                 },
                 {
                     "query": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
@@ -1021,19 +2380,73 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 0.5
+                },
+                {
+                    "query": "How are loans acquired directly by a public entity treated and how are inventories defined in the Rwanda PFM Reform Project audited financial statements?",
+                    "retrieved_chunk_ids": [
+                        "608f7d5d46240767",
+                        "8d5bd11d1c7eeb02",
+                        "a2fcb387cefececb",
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632",
+                        "6c2e3a56f8ed54bd",
+                        "6536c6a2d3926c87",
+                        "883f08bd40847180",
+                        "6cde748986f74f24",
+                        "42f51ea22df36f64"
+                    ],
+                    "relevant_chunk_ids": [
+                        "608f7d5d46240767"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Under which constitutional article and law does the Office of the Auditor General of Rwanda conduct the audit of the Public Finance Management Reform Project?",
+                    "retrieved_chunk_ids": [
+                        "6cde748986f74f24",
+                        "929cf2b1ac47eb40",
+                        "883f08bd40847180",
+                        "6536c6a2d3926c87",
+                        "878b1213ab6f57a3",
+                        "83bc1cde3845eaa5",
+                        "209769a766c71db1",
+                        "57918c4272380a4d",
+                        "300c0a74ed5e32c9",
+                        "07f772683ef056fb"
+                    ],
+                    "relevant_chunk_ids": [
+                        "878b1213ab6f57a3",
+                        "883f08bd40847180",
+                        "6cde748986f74f24"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.6,
+                    "ndcg@5": 0.8854598815714874,
+                    "recall@10": 1.0,
+                    "precision@10": 0.3,
+                    "ndcg@10": 0.8854598815714874
                 }
             ]
         },
         "reranked": {
-            "total_questions": 12,
+            "total_questions": 30,
             "metrics": {
-                "recall@5": 0.9167,
-                "precision@5": 0.2,
-                "ndcg@5": 0.7609,
-                "recall@10": 0.9167,
-                "precision@10": 0.1,
-                "ndcg@10": 0.7609,
-                "mrr": 0.7083
+                "recall@5": 0.95,
+                "precision@5": 0.2133,
+                "ndcg@5": 0.8222,
+                "recall@10": 0.95,
+                "precision@10": 0.1067,
+                "ndcg@10": 0.8222,
+                "mrr": 0.7917
             },
             "individual_results": [
                 {
@@ -1089,6 +2502,58 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "What were Apple's cash and cash equivalents, current marketable securities, accounts receivable, and total current assets as of September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "c3d71c04352e609f",
+                        "983de93fb30e4dfb",
+                        "6a2aa76fdfcf678c",
+                        "139697ee914a7f52",
+                        "536f68900d8fe888",
+                        "ef115d2ee45facec",
+                        "f50feeaf0fb91dc8",
+                        "6a7e794261fd3d37",
+                        "b2e6fbbef8bc6d55",
+                        "e7756a5e39a55fcb"
+                    ],
+                    "relevant_chunk_ids": [
+                        "c3d71c04352e609f"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was Apple's Non-GAAP adjustment to provision for income taxes for the three and twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "139697ee914a7f52",
+                        "6a2aa76fdfcf678c",
+                        "983de93fb30e4dfb",
+                        "c3d71c04352e609f",
+                        "687b0420aac7e57d",
+                        "d0c967c941710751",
+                        "e860747ed9df094c",
+                        "b2e6fbbef8bc6d55",
+                        "fc27d42df7b7fd21",
+                        "39dd67e81f4d2a3a"
+                    ],
+                    "relevant_chunk_ids": [
+                        "139697ee914a7f52"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
                     "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
                     "retrieved_chunk_ids": [
                         "66fe1516454cb423",
@@ -1103,16 +2568,17 @@
                         "1ceced9ddc7c4ca9"
                     ],
                     "relevant_chunk_ids": [
-                        "d83b51aaf54ae483"
+                        "d83b51aaf54ae483",
+                        "66fe1516454cb423"
                     ],
-                    "first_relevant_rank": null,
-                    "mrr": 0.0,
-                    "recall@5": 0.0,
-                    "precision@5": 0.0,
-                    "ndcg@5": 0.0,
-                    "recall@10": 0.0,
-                    "precision@10": 0.0,
-                    "ndcg@10": 0.0
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 0.5,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6131471927654584,
+                    "recall@10": 0.5,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6131471927654584
                 },
                 {
                     "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
@@ -1139,6 +2605,136 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 0.5
+                },
+                {
+                    "query": "What does MSCI identify as its two biggest competitive advantages, and how did its outstanding shares change from F2020 to F2024?",
+                    "retrieved_chunk_ids": [
+                        "1e248c88ddb0bae6",
+                        "11bf0fcf0376e454",
+                        "8ab8d67a93719795",
+                        "9d48fa71afec6474",
+                        "76efbff95643daef",
+                        "1e4a8df00dc5de41",
+                        "83b72720d0f0afbc",
+                        "9b5ac07a897270c6",
+                        "28ed17a7c152c708",
+                        "0b9b2e398c6bcb38"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1e248c88ddb0bae6"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How do asset managers and investors use the MSCI ESG Manager platform and MSCI Climate Solutions?",
+                    "retrieved_chunk_ids": [
+                        "b372ae6c48dc0312",
+                        "8166a0e77f5076e9",
+                        "80fb20e7a53c8f39",
+                        "11bf0fcf0376e454",
+                        "dc5d1a2d1b79527a",
+                        "c9a814c2298dc92b",
+                        "de9dde2ee95d23c3",
+                        "975c470bed5e10bd",
+                        "ec8ae92c6b31396b",
+                        "76efbff95643daef"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b372ae6c48dc0312"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What business and intellectual property risks related to artificial intelligence does MSCI highlight in its 2024 Annual Report?",
+                    "retrieved_chunk_ids": [
+                        "9d48fa71afec6474",
+                        "11bf0fcf0376e454",
+                        "467c7dbc0498fc0e",
+                        "159e1433130ef04a",
+                        "76efbff95643daef",
+                        "90912bd1dfd64044",
+                        "85183c88e24c1bee",
+                        "623d48c2bd242dfd",
+                        "23a50ef262ae304a",
+                        "07378fdb7cfe0545"
+                    ],
+                    "relevant_chunk_ids": [
+                        "4cf101561a834756"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "What does MSCI mean by Run Rate and why is Subscription Sales an important operating metric?",
+                    "retrieved_chunk_ids": [
+                        "4066dd5678271952",
+                        "99605e7d010787d1",
+                        "52f35a9878d2247a",
+                        "bdd1a0faf35a94e6",
+                        "292b516dc3f546cf",
+                        "fc27d42df7b7fd21",
+                        "c18c30a7a48ffd70",
+                        "8b7b4855450ae35a",
+                        "2d8b880a5908e33d",
+                        "15a179ba3352ed73"
+                    ],
+                    "relevant_chunk_ids": [
+                        "99605e7d010787d1"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "How much authorization remained available under MSCI's stock repurchase program as of February 6, 2025?",
+                    "retrieved_chunk_ids": [
+                        "b2e6fbbef8bc6d55",
+                        "306918c3957c0b39",
+                        "e860747ed9df094c",
+                        "15a179ba3352ed73",
+                        "64e856318125242a",
+                        "29359c3bf7376087",
+                        "e8ea15c81e091abc",
+                        "8cc09225d9471388",
+                        "6e2d3890e266f185",
+                        "21d4a7f51707733a"
+                    ],
+                    "relevant_chunk_ids": [
+                        "b2e6fbbef8bc6d55"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
                 },
                 {
                     "query": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
@@ -1182,6 +2778,84 @@
                     ],
                     "relevant_chunk_ids": [
                         "ef115d2ee45facec"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were BeiGene's long-term debt, total non-current liabilities, and total liabilities as of December 31, 2024 compared to 2023?",
+                    "retrieved_chunk_ids": [
+                        "c0947fd93dce9b9e",
+                        "f82782c3fdea321c",
+                        "e1efd7785e6d7987",
+                        "e358af0606d197c7",
+                        "a048d2615059c6a3",
+                        "df82b3c32d4deec3",
+                        "f65454c28e08df3e",
+                        "6a7e794261fd3d37",
+                        "536f68900d8fe888",
+                        "1ccaa17248233db7"
+                    ],
+                    "relevant_chunk_ids": [
+                        "e358af0606d197c7"
+                    ],
+                    "first_relevant_rank": 4,
+                    "mrr": 0.25,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.43067655807339306,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.43067655807339306
+                },
+                {
+                    "query": "What were the beginning balance, current-year additions, and ending balance of BeiGene's gross unrecognized tax benefits for 2024?",
+                    "retrieved_chunk_ids": [
+                        "284b8f053d1c3163",
+                        "28577f80cf093e2e",
+                        "de0f6a4b84536c25",
+                        "e1efd7785e6d7987",
+                        "b5f485d09dcf6cbd",
+                        "f82782c3fdea321c",
+                        "4479116b4783d214",
+                        "3ad0bd41e3b9f689",
+                        "63c2c464d79b9862",
+                        "219b99e253ed5fe9"
+                    ],
+                    "relevant_chunk_ids": [
+                        "284b8f053d1c3163"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How large is BeiGene's global clinical team and what operational advantage does it provide for clinical trials?",
+                    "retrieved_chunk_ids": [
+                        "12420a5e97f3a266",
+                        "de0f6a4b84536c25",
+                        "f8b7e7640b10438c",
+                        "715ef9db3eeeaa68",
+                        "96439f95d7dbff33",
+                        "e1efd7785e6d7987",
+                        "bcaf081c49c074bd",
+                        "3d9b5e060e804cc9",
+                        "07378fdb7cfe0545",
+                        "97a52c8988a2f1d1"
+                    ],
+                    "relevant_chunk_ids": [
+                        "12420a5e97f3a266"
                     ],
                     "first_relevant_rank": 1,
                     "mrr": 1.0,
@@ -1245,6 +2919,58 @@
                     "ndcg@10": 1.0
                 },
                 {
+                    "query": "How large is the North American MRO market directly addressable by MSC and approximately how many distributors exist in the US?",
+                    "retrieved_chunk_ids": [
+                        "a90eacf921fdba04",
+                        "36b19a41e1707fcc",
+                        "3275d0c81d33532a",
+                        "97498cc50aafffe3",
+                        "038a183763fdab0a",
+                        "232ac9c5c7302418",
+                        "6559cbe4050b5138",
+                        "6a542066fde8385b",
+                        "1e4a8df00dc5de41",
+                        "4b46a09298ccc302"
+                    ],
+                    "relevant_chunk_ids": [
+                        "a90eacf921fdba04"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Why does MSC management consider Free Cash Flow (FCF) useful, and what limitations of FCF do they note?",
+                    "retrieved_chunk_ids": [
+                        "8e57a9691577d941",
+                        "27b6e2f44e251dfb",
+                        "bb164934b5af18bb",
+                        "6559cbe4050b5138",
+                        "4b940e09cc7721c9",
+                        "97498cc50aafffe3",
+                        "038a183763fdab0a",
+                        "f0aa56047a173790",
+                        "92ffd1dd4168a52c",
+                        "d3977cd7ed64a2f1"
+                    ],
+                    "relevant_chunk_ids": [
+                        "27b6e2f44e251dfb"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
                     "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
                     "retrieved_chunk_ids": [
                         "09666c0006e7328c",
@@ -1295,6 +3021,110 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 0.5
+                },
+                {
+                    "query": "How are internal controls evaluated and reviewed for the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "f6d8bcd91ebda44f",
+                        "6895f662a55f10c1",
+                        "0fc751b5ea879481",
+                        "b43f487b8482a6fd",
+                        "da83bc4c8e09d047",
+                        "35ff9bc03c92ae27",
+                        "b19aedf394ee8a9a",
+                        "2925aca64174cbd4",
+                        "99502c1e72f67135",
+                        "46d5f7fbd0b9e28d"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6895f662a55f10c1"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "In Note 4 of the El Paso ACFR, what were the August 31, 2023 fair values and hierarchy level of the Large Cap Index and Large Cap Dynamic bank collective investment funds?",
+                    "retrieved_chunk_ids": [
+                        "9d6ad44a6eb699a6",
+                        "f02ea215710baabc",
+                        "cb0807645e8f8f1b",
+                        "b66693e61c3e95de",
+                        "d284a92bf9d627b1",
+                        "a5a4757cf25ab913",
+                        "4031464dfd418ac7",
+                        "84e7026d40b01fe2",
+                        "09666c0006e7328c",
+                        "c3b4de12766fcdc4"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9d6ad44a6eb699a6"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What is the maximum share of a private equity pooled or fund-of-funds vehicle that CEPERT investments should represent under its investment guidelines?",
+                    "retrieved_chunk_ids": [
+                        "9eba0e6eb2041b06",
+                        "5fcec0f6adf04f89",
+                        "ac65944166f3f422",
+                        "49771d2dd3308117",
+                        "2fe4a58628f22d13",
+                        "b84a393ee8b21bec",
+                        "b9805f2d5f23943b",
+                        "ec6b124db05a955c",
+                        "3b990832fce1f3cf",
+                        "0308715a47a7255f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "9eba0e6eb2041b06"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How can a retiring member convert unused sick leave into service under Schedule B of the City of El Paso Employees Retirement Trust?",
+                    "retrieved_chunk_ids": [
+                        "861e1269f0e6bd2e",
+                        "66cffbe12d6a00f2",
+                        "04dc716db630e095",
+                        "bc3d850eb8fd1c3c",
+                        "0fc751b5ea879481",
+                        "b43f487b8482a6fd",
+                        "e57f29c2ba92f7b5",
+                        "54a50920981ccdb8",
+                        "97497751e173557f",
+                        "0c4a0d68c27b5ccb"
+                    ],
+                    "relevant_chunk_ids": [
+                        "66cffbe12d6a00f2"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
                 },
                 {
                     "query": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
@@ -1348,6 +3178,60 @@
                     "recall@10": 1.0,
                     "precision@10": 0.1,
                     "ndcg@10": 0.5
+                },
+                {
+                    "query": "How are loans acquired directly by a public entity treated and how are inventories defined in the Rwanda PFM Reform Project audited financial statements?",
+                    "retrieved_chunk_ids": [
+                        "608f7d5d46240767",
+                        "8d5bd11d1c7eeb02",
+                        "9ac57d608be2e632",
+                        "ecde842f60491be7",
+                        "883f08bd40847180",
+                        "6cde748986f74f24",
+                        "6c2e3a56f8ed54bd",
+                        "a2fcb387cefececb",
+                        "6536c6a2d3926c87",
+                        "42f51ea22df36f64"
+                    ],
+                    "relevant_chunk_ids": [
+                        "608f7d5d46240767"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Under which constitutional article and law does the Office of the Auditor General of Rwanda conduct the audit of the Public Finance Management Reform Project?",
+                    "retrieved_chunk_ids": [
+                        "6cde748986f74f24",
+                        "883f08bd40847180",
+                        "83bc1cde3845eaa5",
+                        "878b1213ab6f57a3",
+                        "929cf2b1ac47eb40",
+                        "57918c4272380a4d",
+                        "6536c6a2d3926c87",
+                        "300c0a74ed5e32c9",
+                        "07f772683ef056fb",
+                        "209769a766c71db1"
+                    ],
+                    "relevant_chunk_ids": [
+                        "878b1213ab6f57a3",
+                        "883f08bd40847180",
+                        "6cde748986f74f24"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.6,
+                    "ndcg@5": 0.9674679834891693,
+                    "recall@10": 1.0,
+                    "precision@10": 0.3,
+                    "ndcg@10": 0.9674679834891693
                 }
             ]
         }
