@@ -255,29 +255,42 @@ The framework calculates:
 
 ## 8. Understand the Output
 
-After running the framework, results are saved inside `outputs/`.
+After running the framework, results are saved inside `outputs/<dataset_name>/`.
 
 Example:
 
 ```text
 outputs/
 └── finance_reports/
-    ├── extracted_pages.json
+    ├── extracted/
+    │   ├── <document_1>.json
+    │   └── <document_2>.json
     ├── chunks.json
     ├── embeddings.npy
-    ├── retrieval_results.json
-    ├── evaluation_results.json
-    └── experiment_metadata.json
+    ├── embedding_metadata.json
+    ├── experiment_metadata.json
+    └── results/
+        ├── hybrid_retrieval_results.json
+        ├── reranked_results.json
+        ├── retrieval_comparison_results.json
+        ├── evaluation_results.json
+        └── retrieval-findings.md
 ```
 
 | Output file | Description |
 |---|---|
-| `extracted_pages.json` | Extracted text from PDF pages |
+| `extracted/<doc>.json` | Extracted text pages saved as one JSON file per PDF |
 | `chunks.json` | Text chunks and their metadata |
 | `embeddings.npy` | Generated embedding vectors |
-| `retrieval_results.json` | Retrieved and reranked results |
-| `evaluation_results.json` | Retrieval evaluation metrics |
-| `experiment_metadata.json` | Experiment configuration, execution time, and resource information |
+| `embedding_metadata.json` | Embedding model name, batch size, shape, and dtype |
+| `experiment_metadata.json` | Experiment configuration, execution time, and resource usage |
+| `results/hybrid_retrieval_results.json` | Hybrid (RRF) retrieval results before reranking |
+| `results/reranked_results.json` | Final reranked results after cross-encoder reranking |
+| `results/retrieval_comparison_results.json` | Side-by-side Dense, BM25, Hybrid, and Reranked results per query |
+| `results/evaluation_results.json` | Multi-method retrieval evaluation metrics (`Recall@K`, `Precision@K`, `MRR`, `NDCG@K`) |
+| `results/retrieval-findings.md` | Auto-generated Markdown summary table and findings report |
+
+> **Tip:** Pass `--use-cache` on subsequent runs to reuse existing `chunks.json` and `embeddings.npy` without re-extracting or re-embedding the PDFs.
 
 ## 9. Recommended Experiment Workflow
 

@@ -1,4 +1,3 @@
-
 import json
 import math
 from pathlib import Path
@@ -65,17 +64,15 @@ def ndcg_at_k(retrieved_ids, relevant_ids, k):
     return dcg / idcg if idcg else 0.0
 
 
-def evaluate_queries(
-    questions_path,
-    search_function,
-    output_dir,
-    ks=(5, 10)
-):
+def load_questions(questions_path):
     questions_path = Path(questions_path)
 
-    with questions_path.open(
-        "r", encoding="utf-8"
-    ) as file:
+    if not questions_path.exists():
+        raise FileNotFoundError(
+            f"Questions file not found: {questions_path}"
+        )
+
+    with questions_path.open("r", encoding="utf-8") as file:
         data = json.load(file)
 
     questions = (
@@ -87,6 +84,10 @@ def evaluate_queries(
     if not isinstance(questions, list) or not questions:
         raise ValueError("No evaluation questions found.")
 
+    return questions
+
+
+def _evaluate_predictions(questions, retrieved_by_query, ks=(5, 10)):
     results = []
     metric_totals = {
         f"{metric}@{k}": 0.0
@@ -116,8 +117,7 @@ def evaluate_queries(
                 f"Missing relevance labels for question: {query}"
             )
 
-        retrieved = search_function(query)
-
+        retrieved = retrieved_by_query[query]
         retrieved_ids = [
             result["chunk_id"]
             for result in retrieved
@@ -125,10 +125,20 @@ def evaluate_queries(
 
         evaluated += 1
 
+        first_hit_rank = next(
+            (
+                rank
+                for rank, cid in enumerate(retrieved_ids, start=1)
+                if cid in set(relevant_ids)
+            ),
+            None
+        )
+
         question_metrics = {
             "query": query,
             "retrieved_chunk_ids": retrieved_ids,
             "relevant_chunk_ids": relevant_ids,
+            "first_relevant_rank": first_hit_rank,
             "mrr": reciprocal_rank(
                 retrieved_ids, relevant_ids
             )
@@ -161,10 +171,74 @@ def evaluate_queries(
         for name, value in metric_totals.items()
     }
 
-    report = {
+    return {
         "total_questions": evaluated,
         "metrics": averages,
         "individual_results": results
+    }
+
+
+def evaluate_queries(
+    questions_path,
+    search_function,
+    output_dir,
+    ks=(5, 10)
+):
+    questions = load_questions(questions_path)
+    retrieved_by_query = {}
+
+    for item in questions:
+        query = item.get("question") or item.get("query")
+        if query and query not in retrieved_by_query:
+            retrieved_by_query[query] = search_function(query)
+
+    report = _evaluate_predictions(questions, retrieved_by_query, ks=ks)
+
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    with (output_dir / "evaluation_results.json").open(
+        "w", encoding="utf-8"
+    ) as file:
+        json.dump(report, file, indent=4, ensure_ascii=False)
+
+    print("\n========== EVALUATION RESULTS ==========")
+
+    for name, value in report["metrics"].items():
+        print(f"{name}: {value:.4f}")
+
+    return report
+
+
+def evaluate_methods(
+    questions_path,
+    method_results_by_query,
+    output_dir,
+    ks=(5, 10)
+):
+    """
+    Evaluate multiple retrieval methods (e.g. dense, bm25, hybrid, reranked)
+    using precomputed retrieval results for each query.
+    """
+    questions = load_questions(questions_path)
+
+    methods_report = {}
+    summary = {}
+
+    for method_name, retrieved_by_query in method_results_by_query.items():
+        method_eval = _evaluate_predictions(
+            questions,
+            retrieved_by_query,
+            ks=ks
+        )
+        methods_report[method_name] = method_eval
+        summary[method_name] = method_eval["metrics"]
+
+    report = {
+        "total_questions": len(questions),
+        "ks": list(ks),
+        "summary": summary,
+        "methods": methods_report
     }
 
     output_dir = Path(output_dir)
@@ -173,11 +247,138 @@ def evaluate_queries(
     with (output_dir / "evaluation_results.json").open(
         "w", encoding="utf-8"
     ) as file:
-        json.dump(report, file, indent=4)
+        json.dump(report, file, indent=4, ensure_ascii=False)
 
-    print("\n========== EVALUATION RESULTS ==========")
-
-    for name, value in averages.items():
-        print(f"{name}: {value:.4f}")
+    print("\n========== EVALUATION SUMMARY ==========")
+    for method_name, metrics in summary.items():
+        metric_str = " | ".join(
+            f"{k}: {v:.4f}" for k, v in metrics.items()
+        )
+        print(f"[{method_name}] {metric_str}")
 
     return report
+
+
+def generate_findings_markdown(
+    metadata,
+    comparison_results,
+    evaluation_report=None,
+    output_path=None
+):
+    """
+    Generate a Markdown findings report summarizing dataset statistics,
+    retrieval method comparison metrics, and per-query results.
+    """
+    lines = [
+        "# Retrieval Findings Report",
+        "",
+        "## 1. Experiment Overview",
+        "",
+        "| Field | Value |",
+        "|---|---|",
+        f"| Dataset | `{metadata['dataset']}` |",
+        f"| Documents Extracted | {metadata['total_documents']} |",
+        f"| Total Pages | {metadata['total_pages']} |",
+        f"| Total Chunks | {metadata['total_chunks']} |",
+        f"| Embedding Model | `{metadata['embedding_model']}` |",
+        f"| Embedding Shape | `{metadata['embedding_shape']}` |",
+        f"| Reranker Model | `{metadata.get('reranker_model') or 'Disabled'}` |",
+        f"| Retrieval `top_k` / `rrf_k` | {metadata['top_k']} / {metadata['rrf_k']} |",
+        f"| Execution Time | {metadata['execution_time_seconds']}s |",
+    ]
+
+    res = metadata.get("resource_usage", {})
+    if res:
+        lines.append(
+            f"| Process RAM | {res.get('ram_used_mb', 'N/A')} MB "
+            f"(System {res.get('system_ram_percent', 'N/A')}%) |"
+        )
+        if "gpu_name" in res:
+            lines.append(
+                f"| GPU | {res['gpu_name']} "
+                f"(Allocated: {res.get('gpu_allocated_mb', 'N/A')} MB, "
+                f"Reserved: {res.get('gpu_reserved_mb', 'N/A')} MB) |"
+            )
+
+    if evaluation_report and evaluation_report.get("summary"):
+        ks = evaluation_report.get("ks", [5, 10])
+        metric_cols = []
+        for k in ks:
+            metric_cols.extend([f"recall@{k}", f"precision@{k}", f"ndcg@{k}"])
+        metric_cols.append("mrr")
+
+        lines.extend([
+            "",
+            "## 2. Evaluation Metrics Comparison",
+            "",
+            f"Evaluated on **{evaluation_report['total_questions']}** questions.",
+            "",
+            "| Method | " + " | ".join(metric_cols) + " |",
+            "|---|" + "|".join(["---"] * len(metric_cols)) + "|"
+        ])
+
+        for method_name, metrics in evaluation_report["summary"].items():
+            vals = [f"{metrics.get(col, 0.0):.4f}" for col in metric_cols]
+            lines.append(f"| `{method_name}` | " + " | ".join(vals) + " |")
+
+        best_mrr = max(
+            evaluation_report["summary"].items(),
+            key=lambda kv: kv[1].get("mrr", 0.0)
+        )
+        lines.extend([
+            "",
+            f"**Highest MRR:** `{best_mrr[0]}` ({best_mrr[1].get('mrr', 0.0):.4f})"
+        ])
+
+        # Per-question rank table
+        methods = list(evaluation_report["methods"].keys())
+        lines.extend([
+            "",
+            "### First Relevant Chunk Rank by Question",
+            "",
+            "| # | Question | " + " | ".join(f"`{m}`" for m in methods) + " |",
+            "|---|---|" + "|".join(["---"] * len(methods)) + "|"
+        ])
+
+        num_q = evaluation_report["total_questions"]
+        for i in range(num_q):
+            q_text = evaluation_report["methods"][methods[0]]["individual_results"][i]["query"]
+            ranks = []
+            for m in methods:
+                r = evaluation_report["methods"][m]["individual_results"][i]["first_relevant_rank"]
+                ranks.append(str(r) if r is not None else "Miss")
+            safe_q = q_text.replace("|", "\\|")
+            lines.append(f"| {i + 1} | {safe_q} | " + " | ".join(ranks) + " |")
+
+    if comparison_results:
+        lines.extend([
+            "",
+            "## 3. Sample Top-1 Retrieval Comparison",
+            "",
+            "| # | Query | Dense Top-1 | BM25 Top-1 | Hybrid Top-1 | Reranked Top-1 |",
+            "|---|---|---|---|---|---|"
+        ])
+
+        for i, entry in enumerate(comparison_results, start=1):
+            def fmt_top1(method_key):
+                items = entry.get("methods", {}).get(method_key) or []
+                if not items:
+                    return "-"
+                top = items[0]
+                return f"`{top['chunk_id']}` ({top['document_name']}, p.{top['page']})"
+
+            safe_q = entry["query"].replace("|", "\\|")
+            lines.append(
+                f"| {i} | {safe_q} | {fmt_top1('dense')} | "
+                f"{fmt_top1('bm25')} | {fmt_top1('hybrid')} | "
+                f"{fmt_top1('reranked')} |"
+            )
+
+    content = "\n".join(lines) + "\n"
+
+    if output_path is not None:
+        output_path = Path(output_path)
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        output_path.write_text(content, encoding="utf-8")
+
+    return content

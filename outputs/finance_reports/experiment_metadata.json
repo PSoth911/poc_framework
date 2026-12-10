@@ -1,0 +1,26 @@
+{
+    "dataset": "D:\\y3\\ragLearn\\poc_framework\\datasets\\finance_reports\\pdfs",
+    "questions_file": "D:\\y3\\ragLearn\\poc_framework\\datasets\\finance_reports\\questions.json",
+    "used_cache": false,
+    "total_documents": 6,
+    "total_pages": 421,
+    "total_chunks": 521,
+    "embedding_model": "BAAI/bge-m3",
+    "embedding_shape": [
+        521,
+        1024
+    ],
+    "top_k": 10,
+    "rrf_k": 60,
+    "reranking_enabled": true,
+    "reranker_model": "BAAI/bge-reranker-v2-m3",
+    "execution_time_seconds": 170.76,
+    "resource_usage": {
+        "ram_used_mb": 3117.88,
+        "system_ram_percent": 88.0,
+        "cpu_percent": 0.0,
+        "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "gpu_allocated_mb": 2175.23,
+        "gpu_reserved_mb": 3006.0
+    }
+}

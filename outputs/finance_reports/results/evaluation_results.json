@@ -1,0 +1,1355 @@
+{
+    "total_questions": 12,
+    "ks": [
+        5,
+        10
+    ],
+    "summary": {
+        "dense": {
+            "recall@5": 0.6667,
+            "precision@5": 0.15,
+            "ndcg@5": 0.6156,
+            "recall@10": 0.75,
+            "precision@10": 0.0833,
+            "ndcg@10": 0.6407,
+            "mrr": 0.6093
+        },
+        "bm25": {
+            "recall@5": 0.8333,
+            "precision@5": 0.1833,
+            "ndcg@5": 0.7718,
+            "recall@10": 1.0,
+            "precision@10": 0.1083,
+            "ndcg@10": 0.8312,
+            "mrr": 0.7778
+        },
+        "hybrid": {
+            "recall@5": 0.8333,
+            "precision@5": 0.1833,
+            "ndcg@5": 0.75,
+            "recall@10": 0.9167,
+            "precision@10": 0.1,
+            "ndcg@10": 0.7778,
+            "mrr": 0.7341
+        },
+        "reranked": {
+            "recall@5": 0.9167,
+            "precision@5": 0.2,
+            "ndcg@5": 0.7609,
+            "recall@10": 0.9167,
+            "precision@10": 0.1,
+            "ndcg@10": 0.7609,
+            "mrr": 0.7083
+        }
+    },
+    "methods": {
+        "dense": {
+            "total_questions": 12,
+            "metrics": {
+                "recall@5": 0.6667,
+                "precision@5": 0.15,
+                "ndcg@5": 0.6156,
+                "recall@10": 0.75,
+                "precision@10": 0.0833,
+                "ndcg@10": 0.6407,
+                "mrr": 0.6093
+            },
+            "individual_results": [
+                {
+                    "query": "What were Apple's total net sales and gross margin for the twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "6a2aa76fdfcf678c",
+                        "139697ee914a7f52",
+                        "983de93fb30e4dfb",
+                        "687b0420aac7e57d",
+                        "c3d71c04352e609f",
+                        "d83b51aaf54ae483",
+                        "0cfbc4a9f6a2d890",
+                        "e415d619ddd49294",
+                        "d0c967c941710751",
+                        "b9a5f9f690457e58"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6a2aa76fdfcf678c"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were Apple's net income, depreciation and amortization, and share-based compensation expense on the FY24 cash flow statement?",
+                    "retrieved_chunk_ids": [
+                        "983de93fb30e4dfb",
+                        "6a2aa76fdfcf678c",
+                        "139697ee914a7f52",
+                        "c3d71c04352e609f",
+                        "39dd67e81f4d2a3a",
+                        "0cfbc4a9f6a2d890",
+                        "bce86e8f1237526a",
+                        "e415d619ddd49294",
+                        "e00e68b3f2d9179a",
+                        "43a547798d4bf0f7"
+                    ],
+                    "relevant_chunk_ids": [
+                        "983de93fb30e4dfb"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
+                    "retrieved_chunk_ids": [
+                        "28ed17a7c152c708",
+                        "66fe1516454cb423",
+                        "5ba1ad565eb38c78",
+                        "da8b7a51a1438913",
+                        "11bf0fcf0376e454",
+                        "11fab44ddea67484",
+                        "6a7e794261fd3d37",
+                        "83b72720d0f0afbc",
+                        "8ab8d67a93719795",
+                        "1e248c88ddb0bae6"
+                    ],
+                    "relevant_chunk_ids": [
+                        "d83b51aaf54ae483"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
+                    "retrieved_chunk_ids": [
+                        "21fbff1ab0d063e5",
+                        "e782fe439cd6ea3b",
+                        "8e3a16e66b5e2756",
+                        "889385e178fc848b",
+                        "ecc9a83391083ed5",
+                        "02a4e1782cc9140f",
+                        "66f4bd7bf7f4a863",
+                        "11bf0fcf0376e454",
+                        "ec8ae92c6b31396b",
+                        "687b0420aac7e57d"
+                    ],
+                    "relevant_chunk_ids": [
+                        "21fbff1ab0d063e5"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
+                    "retrieved_chunk_ids": [
+                        "e1efd7785e6d7987",
+                        "de0f6a4b84536c25",
+                        "f82782c3fdea321c",
+                        "a048d2615059c6a3",
+                        "c0947fd93dce9b9e",
+                        "b5f485d09dcf6cbd",
+                        "a2bace1e40bdc30d",
+                        "715ef9db3eeeaa68",
+                        "27f2f1ec6c5c0eea",
+                        "c59bfd282625e145"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1ccaa17248233db7"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "How was BeiGene's cash, cash equivalents and restricted cash broken down by currency as of December 31, 2024, and by how much did accounts receivable increase?",
+                    "retrieved_chunk_ids": [
+                        "ef115d2ee45facec",
+                        "f82782c3fdea321c",
+                        "e1efd7785e6d7987",
+                        "c0947fd93dce9b9e",
+                        "de0f6a4b84536c25",
+                        "b5f485d09dcf6cbd",
+                        "0cfbc4a9f6a2d890",
+                        "57b909002a838bee",
+                        "a048d2615059c6a3",
+                        "d83b51aaf54ae483"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ef115d2ee45facec"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How many In-Plant programs and installed vending units did MSC Industrial Supply have at the end of FY24?",
+                    "retrieved_chunk_ids": [
+                        "1f8f64922a5498dd",
+                        "3275d0c81d33532a",
+                        "6a542066fde8385b",
+                        "f8bae049d72c4299",
+                        "6559cbe4050b5138",
+                        "038a183763fdab0a",
+                        "97498cc50aafffe3",
+                        "687b0420aac7e57d",
+                        "232ac9c5c7302418",
+                        "36b19a41e1707fcc"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6559cbe4050b5138"
+                    ],
+                    "first_relevant_rank": 5,
+                    "mrr": 0.2,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.38685280723454163,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.38685280723454163
+                },
+                {
+                    "query": "What annual cost savings did MSC's SKU consolidation achieve for the cleaner and degreaser products?",
+                    "retrieved_chunk_ids": [
+                        "f8bae049d72c4299",
+                        "97498cc50aafffe3",
+                        "232ac9c5c7302418",
+                        "3275d0c81d33532a",
+                        "038a183763fdab0a",
+                        "406a49e5f51465e6",
+                        "6a542066fde8385b",
+                        "419e51c826e6e753",
+                        "11fab44ddea67484",
+                        "f0aa56047a173790"
+                    ],
+                    "relevant_chunk_ids": [
+                        "f8bae049d72c4299"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
+                    "retrieved_chunk_ids": [
+                        "09666c0006e7328c",
+                        "49771d2dd3308117",
+                        "c4dfe40de024c696",
+                        "0e41831cd89938b3",
+                        "5d1142514859be37",
+                        "99502c1e72f67135",
+                        "0fc751b5ea879481",
+                        "4031464dfd418ac7",
+                        "cad7c8e24904032a",
+                        "e2ef6a355aaa5d4d"
+                    ],
+                    "relevant_chunk_ids": [
+                        "09666c0006e7328c"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Which experience study period were the City of El Paso Employees Retirement Trust actuarial assumptions based on, and when were the new assumptions implemented?",
+                    "retrieved_chunk_ids": [
+                        "2925aca64174cbd4",
+                        "e57f29c2ba92f7b5",
+                        "352de2a056d02201",
+                        "e2259b49c4bb1ef7",
+                        "0fc751b5ea879481",
+                        "35ff9bc03c92ae27",
+                        "5d1142514859be37",
+                        "839339a988698eee",
+                        "54a50920981ccdb8",
+                        "d284a92bf9d627b1"
+                    ],
+                    "relevant_chunk_ids": [
+                        "7f9e37b6c9e5f664"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
+                    "retrieved_chunk_ids": [
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632",
+                        "42f51ea22df36f64",
+                        "ef12c6ea221d42c1",
+                        "6536c6a2d3926c87",
+                        "883f08bd40847180",
+                        "6cde748986f74f24",
+                        "15c4d4cf70e2de4f",
+                        "209769a766c71db1",
+                        "929cf2b1ac47eb40"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.4,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.2,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was management's comment in the Rwanda PFM Reform Project compliance audit report regarding monitoring implementation of audit recommendations?",
+                    "retrieved_chunk_ids": [
+                        "6536c6a2d3926c87",
+                        "883f08bd40847180",
+                        "ef12c6ea221d42c1",
+                        "929cf2b1ac47eb40",
+                        "42f51ea22df36f64",
+                        "83bc1cde3845eaa5",
+                        "9ac57d608be2e632",
+                        "6cde748986f74f24",
+                        "72ed6acc918b4c3d",
+                        "878b1213ab6f57a3"
+                    ],
+                    "relevant_chunk_ids": [
+                        "72ed6acc918b4c3d"
+                    ],
+                    "first_relevant_rank": 9,
+                    "mrr": 0.1111111111111111,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.3010299956639812
+                }
+            ]
+        },
+        "bm25": {
+            "total_questions": 12,
+            "metrics": {
+                "recall@5": 0.8333,
+                "precision@5": 0.1833,
+                "ndcg@5": 0.7718,
+                "recall@10": 1.0,
+                "precision@10": 0.1083,
+                "ndcg@10": 0.8312,
+                "mrr": 0.7778
+            },
+            "individual_results": [
+                {
+                    "query": "What were Apple's total net sales and gross margin for the twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "6a2aa76fdfcf678c",
+                        "139697ee914a7f52",
+                        "687b0420aac7e57d",
+                        "fea8a8dfe8060416",
+                        "d0c967c941710751",
+                        "983de93fb30e4dfb",
+                        "67772b74ebb8721f",
+                        "0af2cc297be32cc4",
+                        "4066dd5678271952",
+                        "b2e6fbbef8bc6d55"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6a2aa76fdfcf678c"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were Apple's net income, depreciation and amortization, and share-based compensation expense on the FY24 cash flow statement?",
+                    "retrieved_chunk_ids": [
+                        "bb164934b5af18bb",
+                        "6559cbe4050b5138",
+                        "184e3ba582f7b031",
+                        "d031d0d2cac8deec",
+                        "43a547798d4bf0f7",
+                        "983de93fb30e4dfb",
+                        "856add614ee36ecc",
+                        "4066dd5678271952",
+                        "5cf587b82f495723",
+                        "f3c154c3fd7e9f07"
+                    ],
+                    "relevant_chunk_ids": [
+                        "983de93fb30e4dfb"
+                    ],
+                    "first_relevant_rank": 6,
+                    "mrr": 0.16666666666666666,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.3562071871080222
+                },
+                {
+                    "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
+                    "retrieved_chunk_ids": [
+                        "87b8035956b680fd",
+                        "10d45367366749b4",
+                        "1ceced9ddc7c4ca9",
+                        "66fe1516454cb423",
+                        "1265bd554359ecda",
+                        "d83b51aaf54ae483",
+                        "d0c967c941710751",
+                        "687b0420aac7e57d",
+                        "0c2f920ae6245690",
+                        "28ed17a7c152c708"
+                    ],
+                    "relevant_chunk_ids": [
+                        "d83b51aaf54ae483"
+                    ],
+                    "first_relevant_rank": 6,
+                    "mrr": 0.16666666666666666,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.3562071871080222
+                },
+                {
+                    "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
+                    "retrieved_chunk_ids": [
+                        "21fbff1ab0d063e5",
+                        "8e3a16e66b5e2756",
+                        "e782fe439cd6ea3b",
+                        "889385e178fc848b",
+                        "ecc9a83391083ed5",
+                        "cb38b3c4a961dcbc",
+                        "219b99e253ed5fe9",
+                        "02a4e1782cc9140f",
+                        "591e7023a075d263",
+                        "f50feeaf0fb91dc8"
+                    ],
+                    "relevant_chunk_ids": [
+                        "21fbff1ab0d063e5"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
+                    "retrieved_chunk_ids": [
+                        "1ccaa17248233db7",
+                        "608f7d5d46240767",
+                        "b2e6fbbef8bc6d55",
+                        "07378fdb7cfe0545",
+                        "f756ce2d1765386e",
+                        "70ced05099bf3687",
+                        "a2bace1e40bdc30d",
+                        "d20c416859ebeb58",
+                        "7e22c7bcd71b1b72",
+                        "11bf0fcf0376e454"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1ccaa17248233db7"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How was BeiGene's cash, cash equivalents and restricted cash broken down by currency as of December 31, 2024, and by how much did accounts receivable increase?",
+                    "retrieved_chunk_ids": [
+                        "ef115d2ee45facec",
+                        "983de93fb30e4dfb",
+                        "b2e6fbbef8bc6d55",
+                        "c0388ae8c878a24f",
+                        "f538cc13a0f2ebde",
+                        "da8b7a51a1438913",
+                        "57b909002a838bee",
+                        "d68e61d036b8649f",
+                        "85ed61011a0d0c45",
+                        "908ff1944cec090e"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ef115d2ee45facec"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How many In-Plant programs and installed vending units did MSC Industrial Supply have at the end of FY24?",
+                    "retrieved_chunk_ids": [
+                        "6559cbe4050b5138",
+                        "687b0420aac7e57d",
+                        "6a542066fde8385b",
+                        "3275d0c81d33532a",
+                        "4b940e09cc7721c9",
+                        "4c360b0b6d01d79c",
+                        "a90eacf921fdba04",
+                        "64e856318125242a",
+                        "bb164934b5af18bb",
+                        "d0c967c941710751"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6559cbe4050b5138"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What annual cost savings did MSC's SKU consolidation achieve for the cleaner and degreaser products?",
+                    "retrieved_chunk_ids": [
+                        "f8bae049d72c4299",
+                        "8b38aa83cb29619b",
+                        "92ffd1dd4168a52c",
+                        "3e08960d1d23a70a",
+                        "40bb90bff423ef1c",
+                        "97498cc50aafffe3",
+                        "fd49f4fa4d2c81a5",
+                        "d349b7b140b9c347",
+                        "5bea2303350db681",
+                        "c0388ae8c878a24f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "f8bae049d72c4299"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
+                    "retrieved_chunk_ids": [
+                        "4031464dfd418ac7",
+                        "09666c0006e7328c",
+                        "cad7c8e24904032a",
+                        "46d5f7fbd0b9e28d",
+                        "49771d2dd3308117",
+                        "0fc751b5ea879481",
+                        "0a13ae283833243e",
+                        "cb0807645e8f8f1b",
+                        "b43f487b8482a6fd",
+                        "b19aedf394ee8a9a"
+                    ],
+                    "relevant_chunk_ids": [
+                        "09666c0006e7328c"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "Which experience study period were the City of El Paso Employees Retirement Trust actuarial assumptions based on, and when were the new assumptions implemented?",
+                    "retrieved_chunk_ids": [
+                        "2925aca64174cbd4",
+                        "7f9e37b6c9e5f664",
+                        "352de2a056d02201",
+                        "f45a780d1188d457",
+                        "0fc751b5ea879481",
+                        "d284a92bf9d627b1",
+                        "4837b7edff4bb083",
+                        "d661eeb94eb4ae7f",
+                        "e57f29c2ba92f7b5",
+                        "54a50920981ccdb8"
+                    ],
+                    "relevant_chunk_ids": [
+                        "7f9e37b6c9e5f664"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
+                    "retrieved_chunk_ids": [
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632",
+                        "6536c6a2d3926c87",
+                        "42f51ea22df36f64",
+                        "ef12c6ea221d42c1",
+                        "6cde748986f74f24",
+                        "929cf2b1ac47eb40",
+                        "83bc1cde3845eaa5",
+                        "883f08bd40847180",
+                        "878b1213ab6f57a3"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.4,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.2,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was management's comment in the Rwanda PFM Reform Project compliance audit report regarding monitoring implementation of audit recommendations?",
+                    "retrieved_chunk_ids": [
+                        "72ed6acc918b4c3d",
+                        "6536c6a2d3926c87",
+                        "f0bb6ca7abbf2e2c",
+                        "4ab8e842c8d8c425",
+                        "ef12c6ea221d42c1",
+                        "70ced05099bf3687",
+                        "929cf2b1ac47eb40",
+                        "9c4ca1429b803597",
+                        "83bc1cde3845eaa5",
+                        "883f08bd40847180"
+                    ],
+                    "relevant_chunk_ids": [
+                        "72ed6acc918b4c3d"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                }
+            ]
+        },
+        "hybrid": {
+            "total_questions": 12,
+            "metrics": {
+                "recall@5": 0.8333,
+                "precision@5": 0.1833,
+                "ndcg@5": 0.75,
+                "recall@10": 0.9167,
+                "precision@10": 0.1,
+                "ndcg@10": 0.7778,
+                "mrr": 0.7341
+            },
+            "individual_results": [
+                {
+                    "query": "What were Apple's total net sales and gross margin for the twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "6a2aa76fdfcf678c",
+                        "139697ee914a7f52",
+                        "687b0420aac7e57d",
+                        "983de93fb30e4dfb",
+                        "d0c967c941710751",
+                        "fea8a8dfe8060416",
+                        "c3d71c04352e609f",
+                        "d83b51aaf54ae483",
+                        "0cfbc4a9f6a2d890",
+                        "67772b74ebb8721f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6a2aa76fdfcf678c"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were Apple's net income, depreciation and amortization, and share-based compensation expense on the FY24 cash flow statement?",
+                    "retrieved_chunk_ids": [
+                        "983de93fb30e4dfb",
+                        "43a547798d4bf0f7",
+                        "bb164934b5af18bb",
+                        "6a2aa76fdfcf678c",
+                        "6559cbe4050b5138",
+                        "139697ee914a7f52",
+                        "184e3ba582f7b031",
+                        "c3d71c04352e609f",
+                        "d031d0d2cac8deec",
+                        "39dd67e81f4d2a3a"
+                    ],
+                    "relevant_chunk_ids": [
+                        "983de93fb30e4dfb"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
+                    "retrieved_chunk_ids": [
+                        "66fe1516454cb423",
+                        "28ed17a7c152c708",
+                        "87b8035956b680fd",
+                        "10d45367366749b4",
+                        "5ba1ad565eb38c78",
+                        "1ceced9ddc7c4ca9",
+                        "da8b7a51a1438913",
+                        "11bf0fcf0376e454",
+                        "1265bd554359ecda",
+                        "11fab44ddea67484"
+                    ],
+                    "relevant_chunk_ids": [
+                        "d83b51aaf54ae483"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
+                    "retrieved_chunk_ids": [
+                        "21fbff1ab0d063e5",
+                        "e782fe439cd6ea3b",
+                        "8e3a16e66b5e2756",
+                        "889385e178fc848b",
+                        "ecc9a83391083ed5",
+                        "02a4e1782cc9140f",
+                        "cb38b3c4a961dcbc",
+                        "66f4bd7bf7f4a863",
+                        "219b99e253ed5fe9",
+                        "11bf0fcf0376e454"
+                    ],
+                    "relevant_chunk_ids": [
+                        "21fbff1ab0d063e5"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
+                    "retrieved_chunk_ids": [
+                        "a2bace1e40bdc30d",
+                        "e1efd7785e6d7987",
+                        "1ccaa17248233db7",
+                        "de0f6a4b84536c25",
+                        "608f7d5d46240767",
+                        "f82782c3fdea321c",
+                        "b2e6fbbef8bc6d55",
+                        "a048d2615059c6a3",
+                        "07378fdb7cfe0545",
+                        "c0947fd93dce9b9e"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1ccaa17248233db7"
+                    ],
+                    "first_relevant_rank": 3,
+                    "mrr": 0.3333333333333333,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.5,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.5
+                },
+                {
+                    "query": "How was BeiGene's cash, cash equivalents and restricted cash broken down by currency as of December 31, 2024, and by how much did accounts receivable increase?",
+                    "retrieved_chunk_ids": [
+                        "ef115d2ee45facec",
+                        "57b909002a838bee",
+                        "f82782c3fdea321c",
+                        "983de93fb30e4dfb",
+                        "e1efd7785e6d7987",
+                        "b2e6fbbef8bc6d55",
+                        "c0947fd93dce9b9e",
+                        "c0388ae8c878a24f",
+                        "de0f6a4b84536c25",
+                        "f538cc13a0f2ebde"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ef115d2ee45facec"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How many In-Plant programs and installed vending units did MSC Industrial Supply have at the end of FY24?",
+                    "retrieved_chunk_ids": [
+                        "6559cbe4050b5138",
+                        "3275d0c81d33532a",
+                        "6a542066fde8385b",
+                        "687b0420aac7e57d",
+                        "1f8f64922a5498dd",
+                        "f8bae049d72c4299",
+                        "4b940e09cc7721c9",
+                        "038a183763fdab0a",
+                        "4c360b0b6d01d79c",
+                        "97498cc50aafffe3"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6559cbe4050b5138"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What annual cost savings did MSC's SKU consolidation achieve for the cleaner and degreaser products?",
+                    "retrieved_chunk_ids": [
+                        "f8bae049d72c4299",
+                        "97498cc50aafffe3",
+                        "8b38aa83cb29619b",
+                        "232ac9c5c7302418",
+                        "92ffd1dd4168a52c",
+                        "3275d0c81d33532a",
+                        "3e08960d1d23a70a",
+                        "038a183763fdab0a",
+                        "40bb90bff423ef1c",
+                        "406a49e5f51465e6"
+                    ],
+                    "relevant_chunk_ids": [
+                        "f8bae049d72c4299"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
+                    "retrieved_chunk_ids": [
+                        "09666c0006e7328c",
+                        "49771d2dd3308117",
+                        "4031464dfd418ac7",
+                        "cad7c8e24904032a",
+                        "0fc751b5ea879481",
+                        "c4dfe40de024c696",
+                        "0e41831cd89938b3",
+                        "46d5f7fbd0b9e28d",
+                        "5d1142514859be37",
+                        "99502c1e72f67135"
+                    ],
+                    "relevant_chunk_ids": [
+                        "09666c0006e7328c"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Which experience study period were the City of El Paso Employees Retirement Trust actuarial assumptions based on, and when were the new assumptions implemented?",
+                    "retrieved_chunk_ids": [
+                        "2925aca64174cbd4",
+                        "352de2a056d02201",
+                        "0fc751b5ea879481",
+                        "e57f29c2ba92f7b5",
+                        "d284a92bf9d627b1",
+                        "54a50920981ccdb8",
+                        "7f9e37b6c9e5f664",
+                        "e2259b49c4bb1ef7",
+                        "f45a780d1188d457",
+                        "35ff9bc03c92ae27"
+                    ],
+                    "relevant_chunk_ids": [
+                        "7f9e37b6c9e5f664"
+                    ],
+                    "first_relevant_rank": 7,
+                    "mrr": 0.14285714285714285,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.3333333333333333
+                },
+                {
+                    "query": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
+                    "retrieved_chunk_ids": [
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632",
+                        "42f51ea22df36f64",
+                        "6536c6a2d3926c87",
+                        "ef12c6ea221d42c1",
+                        "6cde748986f74f24",
+                        "883f08bd40847180",
+                        "929cf2b1ac47eb40",
+                        "15c4d4cf70e2de4f",
+                        "83bc1cde3845eaa5"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.4,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.2,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was management's comment in the Rwanda PFM Reform Project compliance audit report regarding monitoring implementation of audit recommendations?",
+                    "retrieved_chunk_ids": [
+                        "6536c6a2d3926c87",
+                        "ef12c6ea221d42c1",
+                        "72ed6acc918b4c3d",
+                        "929cf2b1ac47eb40",
+                        "883f08bd40847180",
+                        "83bc1cde3845eaa5",
+                        "f0bb6ca7abbf2e2c",
+                        "4ab8e842c8d8c425",
+                        "42f51ea22df36f64",
+                        "70ced05099bf3687"
+                    ],
+                    "relevant_chunk_ids": [
+                        "72ed6acc918b4c3d"
+                    ],
+                    "first_relevant_rank": 3,
+                    "mrr": 0.3333333333333333,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.5,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.5
+                }
+            ]
+        },
+        "reranked": {
+            "total_questions": 12,
+            "metrics": {
+                "recall@5": 0.9167,
+                "precision@5": 0.2,
+                "ndcg@5": 0.7609,
+                "recall@10": 0.9167,
+                "precision@10": 0.1,
+                "ndcg@10": 0.7609,
+                "mrr": 0.7083
+            },
+            "individual_results": [
+                {
+                    "query": "What were Apple's total net sales and gross margin for the twelve months ended September 28, 2024?",
+                    "retrieved_chunk_ids": [
+                        "6a2aa76fdfcf678c",
+                        "983de93fb30e4dfb",
+                        "139697ee914a7f52",
+                        "c3d71c04352e609f",
+                        "687b0420aac7e57d",
+                        "d0c967c941710751",
+                        "0cfbc4a9f6a2d890",
+                        "d83b51aaf54ae483",
+                        "fea8a8dfe8060416",
+                        "67772b74ebb8721f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6a2aa76fdfcf678c"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were Apple's net income, depreciation and amortization, and share-based compensation expense on the FY24 cash flow statement?",
+                    "retrieved_chunk_ids": [
+                        "983de93fb30e4dfb",
+                        "43a547798d4bf0f7",
+                        "6a2aa76fdfcf678c",
+                        "184e3ba582f7b031",
+                        "139697ee914a7f52",
+                        "39dd67e81f4d2a3a",
+                        "c3d71c04352e609f",
+                        "bb164934b5af18bb",
+                        "d031d0d2cac8deec",
+                        "6559cbe4050b5138"
+                    ],
+                    "relevant_chunk_ids": [
+                        "983de93fb30e4dfb"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
+                    "retrieved_chunk_ids": [
+                        "66fe1516454cb423",
+                        "28ed17a7c152c708",
+                        "da8b7a51a1438913",
+                        "11bf0fcf0376e454",
+                        "10d45367366749b4",
+                        "5ba1ad565eb38c78",
+                        "1265bd554359ecda",
+                        "87b8035956b680fd",
+                        "11fab44ddea67484",
+                        "1ceced9ddc7c4ca9"
+                    ],
+                    "relevant_chunk_ids": [
+                        "d83b51aaf54ae483"
+                    ],
+                    "first_relevant_rank": null,
+                    "mrr": 0.0,
+                    "recall@5": 0.0,
+                    "precision@5": 0.0,
+                    "ndcg@5": 0.0,
+                    "recall@10": 0.0,
+                    "precision@10": 0.0,
+                    "ndcg@10": 0.0
+                },
+                {
+                    "query": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
+                    "retrieved_chunk_ids": [
+                        "e782fe439cd6ea3b",
+                        "889385e178fc848b",
+                        "21fbff1ab0d063e5",
+                        "8e3a16e66b5e2756",
+                        "ecc9a83391083ed5",
+                        "02a4e1782cc9140f",
+                        "cb38b3c4a961dcbc",
+                        "11bf0fcf0376e454",
+                        "219b99e253ed5fe9",
+                        "66f4bd7bf7f4a863"
+                    ],
+                    "relevant_chunk_ids": [
+                        "21fbff1ab0d063e5"
+                    ],
+                    "first_relevant_rank": 3,
+                    "mrr": 0.3333333333333333,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.5,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.5
+                },
+                {
+                    "query": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
+                    "retrieved_chunk_ids": [
+                        "de0f6a4b84536c25",
+                        "1ccaa17248233db7",
+                        "e1efd7785e6d7987",
+                        "f82782c3fdea321c",
+                        "c0947fd93dce9b9e",
+                        "a048d2615059c6a3",
+                        "a2bace1e40bdc30d",
+                        "b2e6fbbef8bc6d55",
+                        "07378fdb7cfe0545",
+                        "608f7d5d46240767"
+                    ],
+                    "relevant_chunk_ids": [
+                        "1ccaa17248233db7"
+                    ],
+                    "first_relevant_rank": 2,
+                    "mrr": 0.5,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.6309297535714575,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.6309297535714575
+                },
+                {
+                    "query": "How was BeiGene's cash, cash equivalents and restricted cash broken down by currency as of December 31, 2024, and by how much did accounts receivable increase?",
+                    "retrieved_chunk_ids": [
+                        "ef115d2ee45facec",
+                        "de0f6a4b84536c25",
+                        "f82782c3fdea321c",
+                        "c0947fd93dce9b9e",
+                        "e1efd7785e6d7987",
+                        "b2e6fbbef8bc6d55",
+                        "57b909002a838bee",
+                        "c0388ae8c878a24f",
+                        "f538cc13a0f2ebde",
+                        "983de93fb30e4dfb"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ef115d2ee45facec"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How many In-Plant programs and installed vending units did MSC Industrial Supply have at the end of FY24?",
+                    "retrieved_chunk_ids": [
+                        "6559cbe4050b5138",
+                        "3275d0c81d33532a",
+                        "687b0420aac7e57d",
+                        "4b940e09cc7721c9",
+                        "97498cc50aafffe3",
+                        "6a542066fde8385b",
+                        "038a183763fdab0a",
+                        "1f8f64922a5498dd",
+                        "f8bae049d72c4299",
+                        "4c360b0b6d01d79c"
+                    ],
+                    "relevant_chunk_ids": [
+                        "6559cbe4050b5138"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What annual cost savings did MSC's SKU consolidation achieve for the cleaner and degreaser products?",
+                    "retrieved_chunk_ids": [
+                        "f8bae049d72c4299",
+                        "97498cc50aafffe3",
+                        "3275d0c81d33532a",
+                        "8b38aa83cb29619b",
+                        "406a49e5f51465e6",
+                        "232ac9c5c7302418",
+                        "038a183763fdab0a",
+                        "40bb90bff423ef1c",
+                        "3e08960d1d23a70a",
+                        "92ffd1dd4168a52c"
+                    ],
+                    "relevant_chunk_ids": [
+                        "f8bae049d72c4299"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
+                    "retrieved_chunk_ids": [
+                        "09666c0006e7328c",
+                        "49771d2dd3308117",
+                        "4031464dfd418ac7",
+                        "cad7c8e24904032a",
+                        "0fc751b5ea879481",
+                        "5d1142514859be37",
+                        "c4dfe40de024c696",
+                        "0e41831cd89938b3",
+                        "99502c1e72f67135",
+                        "46d5f7fbd0b9e28d"
+                    ],
+                    "relevant_chunk_ids": [
+                        "09666c0006e7328c"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "Which experience study period were the City of El Paso Employees Retirement Trust actuarial assumptions based on, and when were the new assumptions implemented?",
+                    "retrieved_chunk_ids": [
+                        "2925aca64174cbd4",
+                        "352de2a056d02201",
+                        "7f9e37b6c9e5f664",
+                        "f45a780d1188d457",
+                        "0fc751b5ea879481",
+                        "54a50920981ccdb8",
+                        "d284a92bf9d627b1",
+                        "e57f29c2ba92f7b5",
+                        "e2259b49c4bb1ef7",
+                        "35ff9bc03c92ae27"
+                    ],
+                    "relevant_chunk_ids": [
+                        "7f9e37b6c9e5f664"
+                    ],
+                    "first_relevant_rank": 3,
+                    "mrr": 0.3333333333333333,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.5,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.5
+                },
+                {
+                    "query": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
+                    "retrieved_chunk_ids": [
+                        "9ac57d608be2e632",
+                        "ecde842f60491be7",
+                        "ef12c6ea221d42c1",
+                        "42f51ea22df36f64",
+                        "6cde748986f74f24",
+                        "83bc1cde3845eaa5",
+                        "883f08bd40847180",
+                        "929cf2b1ac47eb40",
+                        "6536c6a2d3926c87",
+                        "15c4d4cf70e2de4f"
+                    ],
+                    "relevant_chunk_ids": [
+                        "ecde842f60491be7",
+                        "9ac57d608be2e632"
+                    ],
+                    "first_relevant_rank": 1,
+                    "mrr": 1.0,
+                    "recall@5": 1.0,
+                    "precision@5": 0.4,
+                    "ndcg@5": 1.0,
+                    "recall@10": 1.0,
+                    "precision@10": 0.2,
+                    "ndcg@10": 1.0
+                },
+                {
+                    "query": "What was management's comment in the Rwanda PFM Reform Project compliance audit report regarding monitoring implementation of audit recommendations?",
+                    "retrieved_chunk_ids": [
+                        "6536c6a2d3926c87",
+                        "70ced05099bf3687",
+                        "72ed6acc918b4c3d",
+                        "929cf2b1ac47eb40",
+                        "883f08bd40847180",
+                        "83bc1cde3845eaa5",
+                        "ef12c6ea221d42c1",
+                        "f0bb6ca7abbf2e2c",
+                        "42f51ea22df36f64",
+                        "4ab8e842c8d8c425"
+                    ],
+                    "relevant_chunk_ids": [
+                        "72ed6acc918b4c3d"
+                    ],
+                    "first_relevant_rank": 3,
+                    "mrr": 0.3333333333333333,
+                    "recall@5": 1.0,
+                    "precision@5": 0.2,
+                    "ndcg@5": 0.5,
+                    "recall@10": 1.0,
+                    "precision@10": 0.1,
+                    "ndcg@10": 0.5
+                }
+            ]
+        }
+    }
+}

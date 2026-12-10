@@ -1,0 +1,114 @@
+{
+    "dataset": "finance_reports",
+    "questions": [
+        {
+            "id": "q01",
+            "source_document": "FY24_Q4_Consolidated_Financial_Statements.pdf",
+            "question": "What were Apple's total net sales and gross margin for the twelve months ended September 28, 2024?",
+            "expected_answer": "Total net sales were $391,035 million (Products $294,866 million, Services $96,169 million) and gross margin was $180,683 million.",
+            "target_chunk_ids": [
+                "6a2aa76fdfcf678c"
+            ]
+        },
+        {
+            "id": "q02",
+            "source_document": "FY24_Q4_Consolidated_Financial_Statements.pdf",
+            "question": "What were Apple's net income, depreciation and amortization, and share-based compensation expense on the FY24 cash flow statement?",
+            "expected_answer": "Net income was $93,736 million, depreciation and amortization was $11,445 million, and share-based compensation expense was $11,688 million.",
+            "target_chunk_ids": [
+                "983de93fb30e4dfb"
+            ]
+        },
+        {
+            "id": "q03",
+            "source_document": "MSCI 2024 Annual Report.pdf",
+            "question": "What were MSCI's operating revenues, operating income, net income, and diluted EPS in 2024?",
+            "expected_answer": "Operating revenues were $2,856,128 thousand, operating income was $1,528,518 thousand, net income was $1,109,128 thousand, and diluted EPS was $14.05.",
+            "target_chunk_ids": [
+                "d83b51aaf54ae483"
+            ]
+        },
+        {
+            "id": "q04",
+            "source_document": "MSCI 2024 Annual Report.pdf",
+            "question": "Which reporting units were included in MSCI's July 1, 2024 annual goodwill impairment test and what was the conclusion?",
+            "expected_answer": "Index, Analytics, ESG and Climate, Real Assets, and Private Capital Solutions reporting units were tested; the fair value of all reporting units exceeded their carrying values with no impairment.",
+            "target_chunk_ids": [
+                "21fbff1ab0d063e5"
+            ]
+        },
+        {
+            "id": "q05",
+            "source_document": "2025032701037.pdf",
+            "question": "What was BeiGene's net inventory breakdown (raw materials, work in process, and finished goods) as of December 31, 2024?",
+            "expected_answer": "Total inventories, net were US$494,986 thousand: raw materials US$170,584 thousand, work in process US$60,118 thousand, and finished goods US$264,284 thousand.",
+            "target_chunk_ids": [
+                "1ccaa17248233db7"
+            ]
+        },
+        {
+            "id": "q06",
+            "source_document": "2025032701037.pdf",
+            "question": "How was BeiGene's cash, cash equivalents and restricted cash broken down by currency as of December 31, 2024, and by how much did accounts receivable increase?",
+            "expected_answer": "Approximately US$1.1 billion in USD, RMB10.0 billion (~US$1.3 billion) in Renminbi, and US$141.5 million in EUR, AUD, and other currencies; accounts receivable increased 88.9% from US$358.0 million to US$676.3 million.",
+            "target_chunk_ids": [
+                "ef115d2ee45facec"
+            ]
+        },
+        {
+            "id": "q07",
+            "source_document": "MSC_General_Investor_Presentation_Fiscal_2024_Q4.pdf",
+            "question": "How many In-Plant programs and installed vending units did MSC Industrial Supply have at the end of FY24?",
+            "expected_answer": "342 In-Plant programs (+29% YoY) and 27,003 installed vending units (+9% YoY) at FY24 end.",
+            "target_chunk_ids": [
+                "6559cbe4050b5138"
+            ]
+        },
+        {
+            "id": "q08",
+            "source_document": "MSC_General_Investor_Presentation_Fiscal_2024_Q4.pdf",
+            "question": "What annual cost savings did MSC's SKU consolidation achieve for the cleaner and degreaser products?",
+            "expected_answer": "Annual cost savings of $4,443.60 by consolidating 22 Oz. Multi-Purpose Cleaner and 22 Oz. Premium Degreaser into a single 32 Oz. All Purpose Cleaner and Degreaser.",
+            "target_chunk_ids": [
+                "f8bae049d72c4299"
+            ]
+        },
+        {
+            "id": "q09",
+            "source_document": "2024-Annual-Comprehensive-Financial-Report.pdf",
+            "question": "How are cash equivalents and investments managed and held for the City of El Paso Employees Retirement Trust according to Note 3?",
+            "expected_answer": "They are managed by investment managers with discretionary authority within Board guidelines under contracts with the Fund, and held by the Fund's custodian in the Fund's name.",
+            "target_chunk_ids": [
+                "09666c0006e7328c"
+            ]
+        },
+        {
+            "id": "q10",
+            "source_document": "2024-Annual-Comprehensive-Financial-Report.pdf",
+            "question": "Which experience study period were the City of El Paso Employees Retirement Trust actuarial assumptions based on, and when were the new assumptions implemented?",
+            "expected_answer": "Based on the experience study for September 1, 2018 to August 31, 2022 and the 2019 funding policy; implemented effective with the September 1, 2023 interim valuation.",
+            "target_chunk_ids": [
+                "7f9e37b6c9e5f664"
+            ]
+        },
+        {
+            "id": "q11",
+            "source_document": "P1648071cc8a050af18c651fbf05a712e93.pdf",
+            "question": "When and between which parties did the Rwanda Public Finance Management Reform Project originate, and what strategic plan did the credit support?",
+            "expected_answer": "Originated from a financing agreement signed in November 2018 between the Republic of Rwanda and the International Development Association (IDA) to support the PFM Sector Strategic Plan (PFM SSP) 2018/2019-2023/2024.",
+            "target_chunk_ids": [
+                "ecde842f60491be7",
+                "9ac57d608be2e632"
+            ]
+        },
+        {
+            "id": "q12",
+            "source_document": "P1648071cc8a050af18c651fbf05a712e93.pdf",
+            "question": "What was management's comment in the Rwanda PFM Reform Project compliance audit report regarding monitoring implementation of audit recommendations?",
+            "expected_answer": "Management acknowledged the importance of monitoring implementation of audit recommendations and noted it is done unless issues are beyond management such as aligning to DPs agenda and departmental staffing requiring external guidance.",
+            "target_chunk_ids": [
+                "72ed6acc918b4c3d"
+            ]
+        }
+    ]
+}

@@ -1,4 +1,4 @@
-
+import torch
 from sentence_transformers import CrossEncoder
 
 
@@ -7,7 +7,14 @@ def load_reranker(
 ):
     print(f"Loading reranker: {model_name}")
 
-    return CrossEncoder(model_name)
+    model_kwargs = {}
+    if torch.cuda.is_available():
+        model_kwargs["dtype"] = torch.float16
+
+    return CrossEncoder(
+        model_name,
+        model_kwargs=model_kwargs or None
+    )
 
 
 def rerank(

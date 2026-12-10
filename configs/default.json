@@ -8,7 +8,8 @@
     },
     "embedding": {
         "model_name": "BAAI/bge-m3",
-        "batch_size": 32
+        "batch_size": 16,
+        "normalize_embeddings": true
     },
     "retrieval": {
         "top_k": 10,
@@ -16,7 +17,7 @@
     },
     "reranker": {
         "model_name": "BAAI/bge-reranker-v2-m3",
-        "top_k": 5
+        "top_k": 10
     },
     "evaluation": {
         "enabled": false,
@@ -25,6 +26,7 @@
             "precision",
             "mrr",
             "ndcg"
-        ]
+        ],
+        "ks": [5, 10]
     }
 }
